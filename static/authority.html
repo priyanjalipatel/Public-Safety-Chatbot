@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Authority Console – Public Safety Chatbot</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: #e5e7eb;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background: #020617;
+      padding: 16px;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 24px;
+    }
+
+    h2 {
+      margin-top: 0;
+    }
+
+    input, textarea, button {
+      width: 100%;
+      padding: 12px;
+      margin-top: 10px;
+      border-radius: 6px;
+      border: none;
+      font-size: 14px;
+    }
+
+    textarea {
+      resize: vertical;
+    }
+
+    button {
+      background: #2563eb;
+      color: white;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    button:hover {
+      background: #1e40af;
+    }
+
+    .logout {
+      background: #dc2626;
+      margin-top: 12px;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    .chat-box {
+      background: #020617;
+      padding: 16px;
+      border-radius: 8px;
+      margin-top: 20px;
+      max-height: 400px;
+      overflow-y: auto;
+    }
+
+    .message {
+      margin-bottom: 12px;
+    }
+
+    .user {
+      color: #93c5fd;
+    }
+
+    .bot {
+      color: #a7f3d0;
+    }
+
+    .error {
+      color: #fca5a5;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  Authority Console – Public Safety Chatbot
+</header>
+
+<div class="container">
+
+  <!-- LOGIN SECTION -->
+  <div id="login-section">
+    <h2>Authority Login</h2>
+
+    <input id="username" placeholder="Username" />
+    <input id="password" type="password" placeholder="Password" />
+
+    <button onclick="login()">Login</button>
+
+    <div id="login-error" class="error"></div>
+  </div>
+
+  <!-- CHAT SECTION -->
+  <div id="chat-section" class="hidden">
+    <h2>Authority Chat</h2>
+
+    <textarea
+      id="question"
+      rows="3"
+      placeholder="Ask an internal policy / data question..."
+    ></textarea>
+
+    <button onclick="askAuthority()">Ask</button>
+    <button class="logout" onclick="logout()">Logout</button>
+
+    <div class="chat-box" id="chat-box"></div>
+  </div>
+
+</div>
+
+<script>
+  /* -------------------- Token helpers -------------------- */
+
+  function getToken() {
+    return localStorage.getItem("jwt_token");
+  }
+
+  function setToken(token) {
+    localStorage.setItem("jwt_token", token);
+  }
+
+  function clearToken() {
+    localStorage.removeItem("jwt_token");
+  }
+
+  /* -------------------- UI helpers -------------------- */
+
+  function showChat() {
+    document.getElementById("login-section").classList.add("hidden");
+    document.getElementById("chat-section").classList.remove("hidden");
+  }
+
+  function showLogin() {
+    document.getElementById("login-section").classList.remove("hidden");
+    document.getElementById("chat-section").classList.add("hidden");
+  }
+
+  /* -------------------- Auth -------------------- */
+
+  async function login() {
+    const username = document.getElementById("username").value.trim();
+    const password = document.getElementById("password").value.trim();
+    const errorEl = document.getElementById("login-error");
+
+    errorEl.innerText = "";
+
+    if (!username || !password) {
+      errorEl.innerText = "Please enter username and password.";
+      return;
+    }
+
+    const res = await fetch("/auth/login", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        username,
+        password,
+        role: "authority"
+      })
+    });
+
+    const data = await res.json();
+
+    if (!res.ok) {
+      errorEl.innerText = data.detail || "Login failed.";
+      return;
+    }
+
+    setToken(data.access_token);
+    window.location.href = "/ui/authority_dashboard.html";
+  }
+
+  function logout() {
+    clearToken();
+    showLogin();
+  }
+
+  /* -------------------- Chat -------------------- */
+
+  async function askAuthority() {
+    const questionEl = document.getElementById("question");
+    const question = questionEl.value.trim();
+    const token = getToken();
+
+    if (!token) {
+      alert("Session expired. Please login again.");
+      logout();
+      return;
+    }
+
+    if (!question) return;
+
+    const chatBox = document.getElementById("chat-box");
+
+    chatBox.innerHTML += `
+      <div class="message user"><b>You:</b> ${question}</div>
+    `;
+
+    questionEl.value = "";
+
+    const res = await fetch("/chat/authority", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        "Authorization": "Bearer " + token
+      },
+      body: JSON.stringify({ question })
+    });
+
+    const data = await res.json();
+
+    if (!res.ok) {
+      if (res.status === 401 || res.status === 403) {
+        alert("Unauthorized. Please login again.");
+        logout();
+        return;
+      }
+    }
+
+    chatBox.innerHTML += `
+      <div class="message bot"><b>Bot:</b> ${data.answer}</div>
+    `;
+
+    chatBox.scrollTop = chatBox.scrollHeight;
+  }
+
+  /* -------------------- Auto-check -------------------- */
+
+  if (getToken()) {
+    showChat();
+  }
+</script>
+
+</body>
+</html>

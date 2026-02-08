@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Authority Dashboard</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #020617;
+      color: #e5e7eb;
+      padding: 20px;
+    }
+    textarea, button {
+      width: 100%;
+      padding: 12px;
+      margin-top: 10px;
+      border-radius: 6px;
+      border: none;
+    }
+    button {
+      background: #2563eb;
+      color: white;
+      font-weight: bold;
+    }
+    .chat-box {
+      margin-top: 20px;
+      background: #020617;
+      padding: 16px;
+      border-radius: 8px;
+    }
+    .logout {
+      background: #dc2626;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+<h2>Authority Dashboard</h2>
+
+<textarea id="question" rows="3" placeholder="Ask internal questions..."></textarea>
+<button onclick="askAuthority()">Ask</button>
+<button class="logout" onclick="logout()">Logout</button>
+
+<div class="chat-box" id="chat-box"></div>
+
+<script>
+  function getToken() {
+    return localStorage.getItem("jwt_token");
+  }
+
+  function logout() {
+    localStorage.removeItem("jwt_token");
+    window.location.href = "/ui/authority.html";
+  }
+
+  async function askAuthority() {
+    const question = document.getElementById("question").value;
+    const token = getToken();
+
+    if (!token) {
+      alert("Session expired");
+      logout();
+      return;
+    }
+
+    const res = await fetch("/chat/authority", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        "Authorization": "Bearer " + token
+      },
+      body: JSON.stringify({ question })
+    });
+
+    const data = await res.json();
+
+    document.getElementById("chat-box").innerHTML += `
+      <p><b>You:</b> ${question}</p>
+      <p><b>Bot:</b> ${data.answer}</p>
+    `;
+  }
+
+  // Block direct access without token
+  if (!getToken()) {
+    window.location.href = "/ui/authority.html";
+  }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,3011 @@
+year,city,crime description,total_cases
+2020,Delhi,Firearm Offense,70
+2020,Delhi,Domestic Violence,67
+2020,Delhi,Cybercrime,64
+2020,Delhi,Identity Theft,64
+2020,Delhi,Robbery,62
+2020,Delhi,Burglary,61
+2020,Delhi,Fraud,61
+2020,Delhi,Arson,57
+2020,Delhi,Kidnapping,57
+2020,Delhi,Vehicle - Stolen,57
+2020,Delhi,Sexual Assault,55
+2020,Delhi,Vandalism,55
+2020,Mumbai,Fraud,55
+2020,Delhi,Shoplifting,54
+2020,Delhi,Homicide,53
+2020,Mumbai,Illegal Possession,53
+2020,Delhi,Assault,52
+2020,Delhi,Drug Offense,52
+2020,Delhi,Illegal Possession,52
+2020,Delhi,Counterfeiting,51
+2020,Delhi,Extortion,51
+2020,Delhi,Public Intoxication,51
+2020,Bangalore,Assault,50
+2020,Mumbai,Cybercrime,50
+2020,Mumbai,Domestic Violence,50
+2020,Mumbai,Assault,49
+2020,Mumbai,Vandalism,49
+2020,Mumbai,Burglary,48
+2020,Mumbai,Homicide,48
+2020,Mumbai,Sexual Assault,48
+2020,Bangalore,Homicide,46
+2020,Mumbai,Firearm Offense,46
+2020,Mumbai,Traffic Violation,46
+2020,Bangalore,Burglary,45
+2020,Bangalore,Shoplifting,44
+2020,Hyderabad,Vehicle - Stolen,44
+2020,Bangalore,Vandalism,43
+2020,Mumbai,Counterfeiting,43
+2020,Mumbai,Drug Offense,43
+2020,Mumbai,Shoplifting,43
+2020,Bangalore,Public Intoxication,42
+2020,Delhi,Traffic Violation,42
+2020,Mumbai,Arson,42
+2020,Mumbai,Kidnapping,42
+2020,Mumbai,Extortion,41
+2020,Bangalore,Kidnapping,40
+2020,Bangalore,Counterfeiting,39
+2020,Bangalore,Identity Theft,39
+2020,Mumbai,Identity Theft,39
+2020,Bangalore,Domestic Violence,38
+2020,Bangalore,Drug Offense,38
+2020,Bangalore,Extortion,38
+2020,Hyderabad,Domestic Violence,38
+2020,Chennai,Arson,37
+2020,Hyderabad,Identity Theft,37
+2020,Mumbai,Vehicle - Stolen,37
+2020,Kolkata,Counterfeiting,36
+2020,Mumbai,Robbery,36
+2020,Bangalore,Cybercrime,35
+2020,Hyderabad,Burglary,35
+2020,Pune,Vandalism,35
+2020,Chennai,Vandalism,34
+2020,Kolkata,Illegal Possession,34
+2020,Bangalore,Firearm Offense,33
+2020,Bangalore,Illegal Possession,33
+2020,Hyderabad,Homicide,33
+2020,Hyderabad,Public Intoxication,33
+2020,Bangalore,Traffic Violation,32
+2020,Hyderabad,Illegal Possession,32
+2020,Hyderabad,Sexual Assault,32
+2020,Kolkata,Homicide,32
+2020,Chennai,Burglary,31
+2020,Chennai,Counterfeiting,31
+2020,Chennai,Cybercrime,31
+2020,Chennai,Extortion,31
+2020,Hyderabad,Arson,31
+2020,Kolkata,Fraud,31
+2020,Kolkata,Vandalism,31
+2020,Ahmedabad,Shoplifting,30
+2020,Bangalore,Arson,30
+2020,Kolkata,Assault,30
+2020,Kolkata,Robbery,30
+2020,Kolkata,Traffic Violation,30
+2020,Bangalore,Robbery,29
+2020,Bangalore,Vehicle - Stolen,29
+2020,Chennai,Vehicle - Stolen,29
+2020,Hyderabad,Cybercrime,29
+2020,Hyderabad,Extortion,29
+2020,Hyderabad,Vandalism,29
+2020,Kolkata,Arson,29
+2020,Kolkata,Burglary,29
+2020,Kolkata,Identity Theft,29
+2020,Mumbai,Public Intoxication,29
+2020,Hyderabad,Firearm Offense,28
+2020,Hyderabad,Kidnapping,28
+2020,Hyderabad,Robbery,28
+2020,Pune,Sexual Assault,28
+2020,Bangalore,Fraud,27
+2020,Chennai,Homicide,27
+2020,Chennai,Shoplifting,27
+2020,Kolkata,Kidnapping,27
+2020,Kolkata,Public Intoxication,27
+2020,Kolkata,Sexual Assault,27
+2020,Pune,Counterfeiting,27
+2020,Pune,Fraud,27
+2020,Pune,Public Intoxication,27
+2020,Chennai,Identity Theft,26
+2020,Hyderabad,Shoplifting,26
+2020,Hyderabad,Traffic Violation,26
+2020,Kolkata,Vehicle - Stolen,26
+2020,Pune,Burglary,26
+2020,Bangalore,Sexual Assault,25
+2020,Chennai,Illegal Possession,25
+2020,Hyderabad,Fraud,25
+2020,Pune,Firearm Offense,25
+2020,Pune,Identity Theft,25
+2020,Ahmedabad,Domestic Violence,24
+2020,Chennai,Firearm Offense,24
+2020,Chennai,Sexual Assault,24
+2020,Hyderabad,Assault,24
+2020,Hyderabad,Counterfeiting,24
+2020,Pune,Shoplifting,24
+2020,Pune,Traffic Violation,24
+2020,Ahmedabad,Burglary,23
+2020,Ahmedabad,Homicide,23
+2020,Ahmedabad,Sexual Assault,23
+2020,Kolkata,Drug Offense,23
+2020,Kolkata,Firearm Offense,23
+2020,Ahmedabad,Firearm Offense,22
+2020,Jaipur,Identity Theft,22
+2020,Jaipur,Kidnapping,22
+2020,Kolkata,Cybercrime,22
+2020,Kolkata,Domestic Violence,22
+2020,Pune,Homicide,22
+2020,Pune,Robbery,22
+2020,Ahmedabad,Fraud,21
+2020,Ahmedabad,Robbery,21
+2020,Chennai,Traffic Violation,21
+2020,Hyderabad,Drug Offense,21
+2020,Pune,Arson,21
+2020,Pune,Assault,21
+2020,Pune,Vehicle - Stolen,21
+2020,Chennai,Assault,20
+2020,Chennai,Fraud,20
+2020,Chennai,Kidnapping,20
+2020,Jaipur,Extortion,20
+2020,Jaipur,Illegal Possession,20
+2020,Kanpur,Counterfeiting,20
+2020,Lucknow,Assault,20
+2020,Lucknow,Traffic Violation,20
+2020,Ahmedabad,Arson,19
+2020,Ahmedabad,Identity Theft,19
+2020,Ahmedabad,Public Intoxication,19
+2020,Ahmedabad,Vandalism,19
+2020,Ahmedabad,Vehicle - Stolen,19
+2020,Jaipur,Vandalism,19
+2020,Lucknow,Cybercrime,19
+2020,Lucknow,Drug Offense,19
+2020,Pune,Drug Offense,19
+2020,Pune,Illegal Possession,19
+2020,Ahmedabad,Cybercrime,18
+2020,Ahmedabad,Extortion,18
+2020,Ahmedabad,Kidnapping,18
+2020,Kanpur,Extortion,18
+2020,Pune,Extortion,18
+2020,Ahmedabad,Counterfeiting,17
+2020,Ahmedabad,Illegal Possession,17
+2020,Chennai,Domestic Violence,17
+2020,Jaipur,Sexual Assault,17
+2020,Kolkata,Shoplifting,17
+2020,Lucknow,Firearm Offense,17
+2020,Pune,Cybercrime,17
+2020,Pune,Kidnapping,17
+2020,Chennai,Drug Offense,16
+2020,Chennai,Public Intoxication,16
+2020,Chennai,Robbery,16
+2020,Jaipur,Counterfeiting,16
+2020,Jaipur,Drug Offense,16
+2020,Jaipur,Fraud,16
+2020,Jaipur,Traffic Violation,16
+2020,Kanpur,Kidnapping,16
+2020,Kanpur,Vandalism,16
+2020,Lucknow,Burglary,16
+2020,Lucknow,Extortion,16
+2020,Lucknow,Identity Theft,16
+2020,Nagpur,Fraud,16
+2020,Surat,Traffic Violation,16
+2020,Surat,Vandalism,16
+2020,Ahmedabad,Assault,15
+2020,Jaipur,Homicide,15
+2020,Jaipur,Robbery,15
+2020,Lucknow,Arson,15
+2020,Lucknow,Public Intoxication,15
+2020,Ludhiana,Firearm Offense,15
+2020,Surat,Domestic Violence,15
+2020,Surat,Extortion,15
+2020,Surat,Firearm Offense,15
+2020,Ahmedabad,Drug Offense,14
+2020,Jaipur,Arson,14
+2020,Jaipur,Domestic Violence,14
+2020,Jaipur,Vehicle - Stolen,14
+2020,Kanpur,Shoplifting,14
+2020,Kolkata,Extortion,14
+2020,Lucknow,Domestic Violence,14
+2020,Lucknow,Fraud,14
+2020,Lucknow,Homicide,14
+2020,Nagpur,Homicide,14
+2020,Nagpur,Robbery,14
+2020,Pune,Domestic Violence,14
+2020,Surat,Fraud,14
+2020,Thane,Vehicle - Stolen,14
+2020,Agra,Assault,13
+2020,Agra,Firearm Offense,13
+2020,Agra,Shoplifting,13
+2020,Ghaziabad,Identity Theft,13
+2020,Jaipur,Burglary,13
+2020,Jaipur,Firearm Offense,13
+2020,Jaipur,Public Intoxication,13
+2020,Lucknow,Counterfeiting,13
+2020,Lucknow,Kidnapping,13
+2020,Lucknow,Robbery,13
+2020,Lucknow,Vehicle - Stolen,13
+2020,Nagpur,Extortion,13
+2020,Nagpur,Vehicle - Stolen,13
+2020,Patna,Cybercrime,13
+2020,Surat,Drug Offense,13
+2020,Thane,Robbery,13
+2020,Agra,Homicide,12
+2020,Ahmedabad,Traffic Violation,12
+2020,Ghaziabad,Kidnapping,12
+2020,Ghaziabad,Vehicle - Stolen,12
+2020,Indore,Assault,12
+2020,Indore,Extortion,12
+2020,Jaipur,Cybercrime,12
+2020,Jaipur,Shoplifting,12
+2020,Kanpur,Arson,12
+2020,Kanpur,Domestic Violence,12
+2020,Kanpur,Fraud,12
+2020,Kanpur,Robbery,12
+2020,Kanpur,Vehicle - Stolen,12
+2020,Lucknow,Vandalism,12
+2020,Nagpur,Illegal Possession,12
+2020,Nagpur,Shoplifting,12
+2020,Surat,Counterfeiting,12
+2020,Surat,Cybercrime,12
+2020,Surat,Kidnapping,12
+2020,Surat,Robbery,12
+2020,Surat,Vehicle - Stolen,12
+2020,Thane,Domestic Violence,12
+2020,Visakhapatnam,Vandalism,12
+2020,Bhopal,Assault,11
+2020,Ghaziabad,Counterfeiting,11
+2020,Indore,Identity Theft,11
+2020,Kanpur,Burglary,11
+2020,Kanpur,Illegal Possession,11
+2020,Kanpur,Traffic Violation,11
+2020,Lucknow,Illegal Possession,11
+2020,Lucknow,Shoplifting,11
+2020,Surat,Identity Theft,11
+2020,Surat,Illegal Possession,11
+2020,Surat,Sexual Assault,11
+2020,Thane,Fraud,11
+2020,Visakhapatnam,Drug Offense,11
+2020,Visakhapatnam,Traffic Violation,11
+2020,Agra,Arson,10
+2020,Agra,Burglary,10
+2020,Agra,Counterfeiting,10
+2020,Agra,Public Intoxication,10
+2020,Agra,Robbery,10
+2020,Bhopal,Fraud,10
+2020,Bhopal,Kidnapping,10
+2020,Bhopal,Robbery,10
+2020,Indore,Cybercrime,10
+2020,Indore,Domestic Violence,10
+2020,Indore,Drug Offense,10
+2020,Indore,Robbery,10
+2020,Jaipur,Assault,10
+2020,Kanpur,Assault,10
+2020,Kanpur,Public Intoxication,10
+2020,Kanpur,Sexual Assault,10
+2020,Ludhiana,Cybercrime,10
+2020,Ludhiana,Fraud,10
+2020,Nagpur,Assault,10
+2020,Nagpur,Firearm Offense,10
+2020,Nagpur,Public Intoxication,10
+2020,Nagpur,Traffic Violation,10
+2020,Patna,Burglary,10
+2020,Surat,Arson,10
+2020,Visakhapatnam,Arson,10
+2020,Visakhapatnam,Domestic Violence,10
+2020,Visakhapatnam,Robbery,10
+2020,Agra,Identity Theft,9
+2020,Agra,Traffic Violation,9
+2020,Agra,Vandalism,9
+2020,Bhopal,Vandalism,9
+2020,Ghaziabad,Assault,9
+2020,Ghaziabad,Public Intoxication,9
+2020,Indore,Shoplifting,9
+2020,Kanpur,Identity Theft,9
+2020,Lucknow,Sexual Assault,9
+2020,Ludhiana,Burglary,9
+2020,Ludhiana,Drug Offense,9
+2020,Ludhiana,Extortion,9
+2020,Ludhiana,Vehicle - Stolen,9
+2020,Meerut,Firearm Offense,9
+2020,Nagpur,Counterfeiting,9
+2020,Nagpur,Domestic Violence,9
+2020,Patna,Assault,9
+2020,Patna,Domestic Violence,9
+2020,Patna,Firearm Offense,9
+2020,Patna,Public Intoxication,9
+2020,Patna,Robbery,9
+2020,Surat,Burglary,9
+2020,Thane,Counterfeiting,9
+2020,Thane,Extortion,9
+2020,Thane,Identity Theft,9
+2020,Thane,Kidnapping,9
+2020,Thane,Shoplifting,9
+2020,Visakhapatnam,Fraud,9
+2020,Visakhapatnam,Homicide,9
+2020,Visakhapatnam,Illegal Possession,9
+2020,Agra,Domestic Violence,8
+2020,Agra,Kidnapping,8
+2020,Bhopal,Firearm Offense,8
+2020,Bhopal,Shoplifting,8
+2020,Bhopal,Traffic Violation,8
+2020,Bhopal,Vehicle - Stolen,8
+2020,Ghaziabad,Drug Offense,8
+2020,Ghaziabad,Extortion,8
+2020,Ghaziabad,Robbery,8
+2020,Ghaziabad,Traffic Violation,8
+2020,Indore,Firearm Offense,8
+2020,Indore,Homicide,8
+2020,Indore,Sexual Assault,8
+2020,Kalyan,Traffic Violation,8
+2020,Kanpur,Cybercrime,8
+2020,Kanpur,Drug Offense,8
+2020,Ludhiana,Vandalism,8
+2020,Meerut,Drug Offense,8
+2020,Nagpur,Drug Offense,8
+2020,Nagpur,Identity Theft,8
+2020,Patna,Arson,8
+2020,Patna,Illegal Possession,8
+2020,Patna,Shoplifting,8
+2020,Surat,Assault,8
+2020,Surat,Public Intoxication,8
+2020,Surat,Shoplifting,8
+2020,Thane,Cybercrime,8
+2020,Visakhapatnam,Firearm Offense,8
+2020,Visakhapatnam,Kidnapping,8
+2020,Visakhapatnam,Vehicle - Stolen,8
+2020,Bhopal,Burglary,7
+2020,Bhopal,Identity Theft,7
+2020,Bhopal,Public Intoxication,7
+2020,Bhopal,Sexual Assault,7
+2020,Faridabad,Assault,7
+2020,Faridabad,Firearm Offense,7
+2020,Ghaziabad,Fraud,7
+2020,Ghaziabad,Illegal Possession,7
+2020,Indore,Burglary,7
+2020,Indore,Traffic Violation,7
+2020,Kalyan,Homicide,7
+2020,Kalyan,Public Intoxication,7
+2020,Kanpur,Homicide,7
+2020,Ludhiana,Homicide,7
+2020,Ludhiana,Identity Theft,7
+2020,Ludhiana,Illegal Possession,7
+2020,Ludhiana,Kidnapping,7
+2020,Ludhiana,Shoplifting,7
+2020,Meerut,Domestic Violence,7
+2020,Meerut,Kidnapping,7
+2020,Meerut,Robbery,7
+2020,Nagpur,Burglary,7
+2020,Nagpur,Vandalism,7
+2020,Nashik,Extortion,7
+2020,Rajkot,Cybercrime,7
+2020,Srinagar,Traffic Violation,7
+2020,Srinagar,Vehicle - Stolen,7
+2020,Thane,Burglary,7
+2020,Thane,Homicide,7
+2020,Thane,Illegal Possession,7
+2020,Varanasi,Domestic Violence,7
+2020,Vasai,Homicide,7
+2020,Visakhapatnam,Assault,7
+2020,Visakhapatnam,Cybercrime,7
+2020,Visakhapatnam,Shoplifting,7
+2020,Agra,Drug Offense,6
+2020,Bhopal,Arson,6
+2020,Bhopal,Drug Offense,6
+2020,Bhopal,Homicide,6
+2020,Bhopal,Illegal Possession,6
+2020,Faridabad,Domestic Violence,6
+2020,Ghaziabad,Arson,6
+2020,Ghaziabad,Domestic Violence,6
+2020,Ghaziabad,Firearm Offense,6
+2020,Indore,Counterfeiting,6
+2020,Indore,Kidnapping,6
+2020,Indore,Public Intoxication,6
+2020,Indore,Vehicle - Stolen,6
+2020,Kalyan,Vandalism,6
+2020,Ludhiana,Arson,6
+2020,Ludhiana,Assault,6
+2020,Ludhiana,Counterfeiting,6
+2020,Ludhiana,Sexual Assault,6
+2020,Ludhiana,Traffic Violation,6
+2020,Meerut,Burglary,6
+2020,Meerut,Counterfeiting,6
+2020,Meerut,Sexual Assault,6
+2020,Nagpur,Arson,6
+2020,Nagpur,Cybercrime,6
+2020,Nagpur,Sexual Assault,6
+2020,Nashik,Counterfeiting,6
+2020,Patna,Drug Offense,6
+2020,Patna,Extortion,6
+2020,Patna,Sexual Assault,6
+2020,Patna,Traffic Violation,6
+2020,Patna,Vandalism,6
+2020,Rajkot,Extortion,6
+2020,Rajkot,Public Intoxication,6
+2020,Srinagar,Counterfeiting,6
+2020,Srinagar,Firearm Offense,6
+2020,Srinagar,Homicide,6
+2020,Srinagar,Shoplifting,6
+2020,Surat,Homicide,6
+2020,Thane,Drug Offense,6
+2020,Thane,Firearm Offense,6
+2020,Thane,Public Intoxication,6
+2020,Thane,Sexual Assault,6
+2020,Thane,Traffic Violation,6
+2020,Varanasi,Firearm Offense,6
+2020,Varanasi,Robbery,6
+2020,Varanasi,Shoplifting,6
+2020,Varanasi,Traffic Violation,6
+2020,Vasai,Extortion,6
+2020,Visakhapatnam,Counterfeiting,6
+2020,Visakhapatnam,Sexual Assault,6
+2020,Agra,Cybercrime,5
+2020,Agra,Illegal Possession,5
+2020,Agra,Sexual Assault,5
+2020,Agra,Vehicle - Stolen,5
+2020,Bhopal,Counterfeiting,5
+2020,Bhopal,Cybercrime,5
+2020,Bhopal,Domestic Violence,5
+2020,Faridabad,Cybercrime,5
+2020,Faridabad,Homicide,5
+2020,Faridabad,Public Intoxication,5
+2020,Faridabad,Vandalism,5
+2020,Ghaziabad,Cybercrime,5
+2020,Ghaziabad,Homicide,5
+2020,Ghaziabad,Sexual Assault,5
+2020,Ghaziabad,Shoplifting,5
+2020,Ghaziabad,Vandalism,5
+2020,Indore,Fraud,5
+2020,Indore,Vandalism,5
+2020,Kalyan,Burglary,5
+2020,Kalyan,Drug Offense,5
+2020,Kalyan,Kidnapping,5
+2020,Kalyan,Sexual Assault,5
+2020,Kalyan,Shoplifting,5
+2020,Ludhiana,Domestic Violence,5
+2020,Ludhiana,Robbery,5
+2020,Meerut,Cybercrime,5
+2020,Meerut,Homicide,5
+2020,Meerut,Vehicle - Stolen,5
+2020,Nashik,Assault,5
+2020,Nashik,Firearm Offense,5
+2020,Nashik,Kidnapping,5
+2020,Nashik,Sexual Assault,5
+2020,Patna,Fraud,5
+2020,Patna,Homicide,5
+2020,Patna,Identity Theft,5
+2020,Patna,Kidnapping,5
+2020,Patna,Vehicle - Stolen,5
+2020,Rajkot,Fraud,5
+2020,Rajkot,Homicide,5
+2020,Srinagar,Arson,5
+2020,Srinagar,Extortion,5
+2020,Srinagar,Fraud,5
+2020,Srinagar,Public Intoxication,5
+2020,Thane,Arson,5
+2020,Thane,Vandalism,5
+2020,Varanasi,Arson,5
+2020,Varanasi,Counterfeiting,5
+2020,Varanasi,Kidnapping,5
+2020,Vasai,Assault,5
+2020,Vasai,Vandalism,5
+2020,Visakhapatnam,Burglary,5
+2020,Visakhapatnam,Extortion,5
+2020,Visakhapatnam,Identity Theft,5
+2020,Agra,Extortion,4
+2020,Agra,Fraud,4
+2020,Faridabad,Counterfeiting,4
+2020,Faridabad,Identity Theft,4
+2020,Faridabad,Illegal Possession,4
+2020,Faridabad,Robbery,4
+2020,Ghaziabad,Burglary,4
+2020,Indore,Arson,4
+2020,Indore,Illegal Possession,4
+2020,Kalyan,Extortion,4
+2020,Kalyan,Vehicle - Stolen,4
+2020,Kanpur,Firearm Offense,4
+2020,Meerut,Arson,4
+2020,Meerut,Traffic Violation,4
+2020,Nagpur,Kidnapping,4
+2020,Nashik,Arson,4
+2020,Nashik,Domestic Violence,4
+2020,Nashik,Homicide,4
+2020,Nashik,Identity Theft,4
+2020,Nashik,Shoplifting,4
+2020,Nashik,Vandalism,4
+2020,Patna,Counterfeiting,4
+2020,Rajkot,Burglary,4
+2020,Rajkot,Firearm Offense,4
+2020,Srinagar,Illegal Possession,4
+2020,Srinagar,Kidnapping,4
+2020,Srinagar,Vandalism,4
+2020,Thane,Assault,4
+2020,Varanasi,Burglary,4
+2020,Varanasi,Homicide,4
+2020,Varanasi,Vandalism,4
+2020,Varanasi,Vehicle - Stolen,4
+2020,Vasai,Counterfeiting,4
+2020,Vasai,Domestic Violence,4
+2020,Vasai,Drug Offense,4
+2020,Vasai,Firearm Offense,4
+2020,Vasai,Robbery,4
+2020,Vasai,Shoplifting,4
+2020,Visakhapatnam,Public Intoxication,4
+2020,Bhopal,Extortion,3
+2020,Faridabad,Arson,3
+2020,Faridabad,Drug Offense,3
+2020,Faridabad,Sexual Assault,3
+2020,Faridabad,Shoplifting,3
+2020,Kalyan,Arson,3
+2020,Kalyan,Assault,3
+2020,Kalyan,Domestic Violence,3
+2020,Ludhiana,Public Intoxication,3
+2020,Meerut,Assault,3
+2020,Meerut,Illegal Possession,3
+2020,Meerut,Shoplifting,3
+2020,Meerut,Vandalism,3
+2020,Nashik,Cybercrime,3
+2020,Nashik,Robbery,3
+2020,Rajkot,Domestic Violence,3
+2020,Rajkot,Illegal Possession,3
+2020,Rajkot,Kidnapping,3
+2020,Rajkot,Robbery,3
+2020,Rajkot,Vehicle - Stolen,3
+2020,Srinagar,Assault,3
+2020,Srinagar,Burglary,3
+2020,Srinagar,Cybercrime,3
+2020,Srinagar,Robbery,3
+2020,Varanasi,Assault,3
+2020,Varanasi,Cybercrime,3
+2020,Varanasi,Drug Offense,3
+2020,Varanasi,Fraud,3
+2020,Varanasi,Illegal Possession,3
+2020,Varanasi,Public Intoxication,3
+2020,Varanasi,Sexual Assault,3
+2020,Vasai,Burglary,3
+2020,Vasai,Fraud,3
+2020,Vasai,Illegal Possession,3
+2020,Vasai,Kidnapping,3
+2020,Vasai,Public Intoxication,3
+2020,Vasai,Sexual Assault,3
+2020,Vasai,Traffic Violation,3
+2020,Vasai,Vehicle - Stolen,3
+2020,Faridabad,Kidnapping,2
+2020,Faridabad,Vehicle - Stolen,2
+2020,Kalyan,Cybercrime,2
+2020,Kalyan,Firearm Offense,2
+2020,Kalyan,Identity Theft,2
+2020,Kalyan,Robbery,2
+2020,Meerut,Extortion,2
+2020,Meerut,Fraud,2
+2020,Meerut,Identity Theft,2
+2020,Meerut,Public Intoxication,2
+2020,Nashik,Drug Offense,2
+2020,Nashik,Fraud,2
+2020,Nashik,Illegal Possession,2
+2020,Nashik,Traffic Violation,2
+2020,Nashik,Vehicle - Stolen,2
+2020,Rajkot,Drug Offense,2
+2020,Rajkot,Sexual Assault,2
+2020,Rajkot,Traffic Violation,2
+2020,Rajkot,Vandalism,2
+2020,Srinagar,Drug Offense,2
+2020,Srinagar,Identity Theft,2
+2020,Srinagar,Sexual Assault,2
+2020,Varanasi,Identity Theft,2
+2020,Vasai,Cybercrime,2
+2020,Vasai,Identity Theft,2
+2020,Faridabad,Burglary,1
+2020,Faridabad,Traffic Violation,1
+2020,Kalyan,Fraud,1
+2020,Kalyan,Illegal Possession,1
+2020,Nashik,Burglary,1
+2020,Nashik,Public Intoxication,1
+2020,Rajkot,Arson,1
+2020,Rajkot,Assault,1
+2020,Rajkot,Counterfeiting,1
+2020,Rajkot,Identity Theft,1
+2020,Varanasi,Extortion,1
+2020,Vasai,Arson,1
+2021,Delhi,Kidnapping,69
+2021,Delhi,Cybercrime,67
+2021,Delhi,Homicide,67
+2021,Delhi,Domestic Violence,62
+2021,Delhi,Extortion,62
+2021,Delhi,Robbery,62
+2021,Delhi,Fraud,60
+2021,Delhi,Sexual Assault,60
+2021,Delhi,Firearm Offense,58
+2021,Delhi,Shoplifting,58
+2021,Delhi,Identity Theft,57
+2021,Mumbai,Identity Theft,57
+2021,Delhi,Assault,56
+2021,Mumbai,Kidnapping,56
+2021,Delhi,Illegal Possession,55
+2021,Delhi,Vandalism,55
+2021,Delhi,Drug Offense,54
+2021,Delhi,Public Intoxication,53
+2021,Delhi,Counterfeiting,52
+2021,Mumbai,Illegal Possession,52
+2021,Mumbai,Sexual Assault,51
+2021,Delhi,Burglary,50
+2021,Delhi,Vehicle - Stolen,50
+2021,Delhi,Arson,49
+2021,Mumbai,Arson,49
+2021,Mumbai,Robbery,49
+2021,Bangalore,Domestic Violence,48
+2021,Bangalore,Public Intoxication,47
+2021,Mumbai,Drug Offense,47
+2021,Mumbai,Burglary,46
+2021,Mumbai,Vandalism,46
+2021,Mumbai,Fraud,45
+2021,Mumbai,Shoplifting,45
+2021,Bangalore,Burglary,44
+2021,Bangalore,Robbery,44
+2021,Mumbai,Homicide,44
+2021,Mumbai,Public Intoxication,44
+2021,Bangalore,Fraud,43
+2021,Mumbai,Firearm Offense,43
+2021,Bangalore,Drug Offense,42
+2021,Bangalore,Vandalism,42
+2021,Delhi,Traffic Violation,42
+2021,Mumbai,Assault,42
+2021,Hyderabad,Identity Theft,41
+2021,Hyderabad,Shoplifting,41
+2021,Mumbai,Extortion,41
+2021,Bangalore,Vehicle - Stolen,40
+2021,Hyderabad,Cybercrime,40
+2021,Mumbai,Domestic Violence,40
+2021,Bangalore,Assault,38
+2021,Bangalore,Counterfeiting,38
+2021,Bangalore,Identity Theft,38
+2021,Mumbai,Cybercrime,38
+2021,Bangalore,Kidnapping,37
+2021,Bangalore,Traffic Violation,37
+2021,Bangalore,Illegal Possession,36
+2021,Hyderabad,Arson,36
+2021,Mumbai,Vehicle - Stolen,36
+2021,Bangalore,Cybercrime,35
+2021,Bangalore,Homicide,35
+2021,Hyderabad,Firearm Offense,35
+2021,Mumbai,Counterfeiting,35
+2021,Chennai,Homicide,34
+2021,Chennai,Sexual Assault,34
+2021,Hyderabad,Counterfeiting,34
+2021,Hyderabad,Traffic Violation,34
+2021,Mumbai,Traffic Violation,34
+2021,Chennai,Identity Theft,33
+2021,Kolkata,Fraud,33
+2021,Pune,Traffic Violation,33
+2021,Bangalore,Firearm Offense,32
+2021,Chennai,Kidnapping,32
+2021,Hyderabad,Robbery,32
+2021,Hyderabad,Sexual Assault,32
+2021,Hyderabad,Vehicle - Stolen,32
+2021,Pune,Vehicle - Stolen,32
+2021,Bangalore,Extortion,31
+2021,Chennai,Arson,31
+2021,Hyderabad,Drug Offense,31
+2021,Hyderabad,Fraud,31
+2021,Kolkata,Firearm Offense,31
+2021,Kolkata,Illegal Possession,31
+2021,Pune,Shoplifting,31
+2021,Bangalore,Sexual Assault,30
+2021,Bangalore,Shoplifting,30
+2021,Chennai,Vehicle - Stolen,30
+2021,Hyderabad,Homicide,30
+2021,Hyderabad,Public Intoxication,30
+2021,Hyderabad,Vandalism,30
+2021,Kolkata,Assault,30
+2021,Chennai,Shoplifting,29
+2021,Chennai,Vandalism,29
+2021,Kolkata,Domestic Violence,29
+2021,Ahmedabad,Drug Offense,28
+2021,Ahmedabad,Sexual Assault,28
+2021,Chennai,Fraud,28
+2021,Kolkata,Vandalism,28
+2021,Lucknow,Homicide,28
+2021,Ahmedabad,Kidnapping,27
+2021,Chennai,Firearm Offense,27
+2021,Chennai,Traffic Violation,27
+2021,Hyderabad,Domestic Violence,27
+2021,Hyderabad,Extortion,27
+2021,Kolkata,Cybercrime,27
+2021,Kolkata,Identity Theft,27
+2021,Kolkata,Robbery,27
+2021,Pune,Cybercrime,27
+2021,Kolkata,Public Intoxication,26
+2021,Pune,Illegal Possession,26
+2021,Ahmedabad,Counterfeiting,25
+2021,Ahmedabad,Extortion,25
+2021,Ahmedabad,Public Intoxication,25
+2021,Kolkata,Arson,25
+2021,Kolkata,Burglary,25
+2021,Kolkata,Kidnapping,25
+2021,Kolkata,Traffic Violation,25
+2021,Lucknow,Extortion,25
+2021,Pune,Kidnapping,25
+2021,Pune,Sexual Assault,25
+2021,Chennai,Assault,24
+2021,Chennai,Counterfeiting,24
+2021,Chennai,Drug Offense,24
+2021,Chennai,Public Intoxication,24
+2021,Hyderabad,Burglary,24
+2021,Hyderabad,Illegal Possession,24
+2021,Jaipur,Firearm Offense,24
+2021,Jaipur,Fraud,24
+2021,Pune,Public Intoxication,24
+2021,Pune,Robbery,24
+2021,Bangalore,Arson,23
+2021,Chennai,Burglary,23
+2021,Hyderabad,Assault,23
+2021,Kolkata,Counterfeiting,23
+2021,Kolkata,Drug Offense,23
+2021,Pune,Fraud,23
+2021,Pune,Vandalism,23
+2021,Ahmedabad,Vandalism,22
+2021,Chennai,Illegal Possession,22
+2021,Kolkata,Sexual Assault,22
+2021,Nagpur,Assault,22
+2021,Ahmedabad,Domestic Violence,21
+2021,Chennai,Extortion,21
+2021,Hyderabad,Kidnapping,21
+2021,Jaipur,Counterfeiting,21
+2021,Jaipur,Drug Offense,21
+2021,Kolkata,Shoplifting,21
+2021,Lucknow,Burglary,21
+2021,Lucknow,Kidnapping,21
+2021,Ahmedabad,Fraud,20
+2021,Ahmedabad,Traffic Violation,20
+2021,Chennai,Domestic Violence,20
+2021,Jaipur,Homicide,20
+2021,Jaipur,Sexual Assault,20
+2021,Pune,Assault,20
+2021,Pune,Drug Offense,20
+2021,Pune,Extortion,20
+2021,Ahmedabad,Homicide,19
+2021,Ahmedabad,Robbery,19
+2021,Ahmedabad,Shoplifting,19
+2021,Chennai,Cybercrime,19
+2021,Jaipur,Vandalism,19
+2021,Kolkata,Homicide,19
+2021,Kolkata,Vehicle - Stolen,19
+2021,Lucknow,Illegal Possession,19
+2021,Lucknow,Vandalism,19
+2021,Nagpur,Drug Offense,19
+2021,Pune,Arson,19
+2021,Pune,Burglary,19
+2021,Pune,Firearm Offense,19
+2021,Pune,Homicide,19
+2021,Ahmedabad,Arson,18
+2021,Ahmedabad,Cybercrime,18
+2021,Chennai,Robbery,18
+2021,Jaipur,Illegal Possession,18
+2021,Kolkata,Extortion,18
+2021,Lucknow,Assault,18
+2021,Jaipur,Identity Theft,17
+2021,Jaipur,Public Intoxication,17
+2021,Kanpur,Vandalism,17
+2021,Lucknow,Robbery,17
+2021,Jaipur,Domestic Violence,16
+2021,Jaipur,Kidnapping,16
+2021,Jaipur,Shoplifting,16
+2021,Lucknow,Fraud,16
+2021,Lucknow,Traffic Violation,16
+2021,Lucknow,Vehicle - Stolen,16
+2021,Pune,Counterfeiting,16
+2021,Ahmedabad,Burglary,15
+2021,Ahmedabad,Firearm Offense,15
+2021,Ahmedabad,Identity Theft,15
+2021,Ahmedabad,Illegal Possession,15
+2021,Jaipur,Cybercrime,15
+2021,Jaipur,Robbery,15
+2021,Jaipur,Traffic Violation,15
+2021,Kanpur,Shoplifting,15
+2021,Lucknow,Arson,15
+2021,Ludhiana,Fraud,15
+2021,Nagpur,Shoplifting,15
+2021,Nagpur,Vandalism,15
+2021,Pune,Domestic Violence,15
+2021,Surat,Vandalism,15
+2021,Ahmedabad,Assault,14
+2021,Ahmedabad,Vehicle - Stolen,14
+2021,Indore,Firearm Offense,14
+2021,Jaipur,Assault,14
+2021,Jaipur,Extortion,14
+2021,Kanpur,Counterfeiting,14
+2021,Kanpur,Identity Theft,14
+2021,Lucknow,Public Intoxication,14
+2021,Surat,Robbery,14
+2021,Ghaziabad,Domestic Violence,13
+2021,Jaipur,Burglary,13
+2021,Kanpur,Burglary,13
+2021,Kanpur,Drug Offense,13
+2021,Kanpur,Kidnapping,13
+2021,Lucknow,Drug Offense,13
+2021,Lucknow,Sexual Assault,13
+2021,Nagpur,Burglary,13
+2021,Nagpur,Traffic Violation,13
+2021,Surat,Assault,13
+2021,Surat,Cybercrime,13
+2021,Surat,Domestic Violence,13
+2021,Surat,Fraud,13
+2021,Surat,Public Intoxication,13
+2021,Visakhapatnam,Assault,13
+2021,Agra,Domestic Violence,12
+2021,Agra,Extortion,12
+2021,Agra,Public Intoxication,12
+2021,Jaipur,Arson,12
+2021,Kanpur,Vehicle - Stolen,12
+2021,Lucknow,Domestic Violence,12
+2021,Lucknow,Firearm Offense,12
+2021,Lucknow,Shoplifting,12
+2021,Nagpur,Extortion,12
+2021,Nagpur,Homicide,12
+2021,Nagpur,Public Intoxication,12
+2021,Patna,Arson,12
+2021,Patna,Fraud,12
+2021,Pune,Identity Theft,12
+2021,Surat,Extortion,12
+2021,Surat,Firearm Offense,12
+2021,Surat,Traffic Violation,12
+2021,Visakhapatnam,Fraud,12
+2021,Visakhapatnam,Traffic Violation,12
+2021,Bhopal,Illegal Possession,11
+2021,Bhopal,Shoplifting,11
+2021,Bhopal,Vandalism,11
+2021,Ghaziabad,Extortion,11
+2021,Indore,Burglary,11
+2021,Indore,Cybercrime,11
+2021,Kanpur,Fraud,11
+2021,Lucknow,Identity Theft,11
+2021,Ludhiana,Firearm Offense,11
+2021,Ludhiana,Kidnapping,11
+2021,Ludhiana,Shoplifting,11
+2021,Meerut,Burglary,11
+2021,Nagpur,Vehicle - Stolen,11
+2021,Patna,Domestic Violence,11
+2021,Patna,Sexual Assault,11
+2021,Surat,Homicide,11
+2021,Surat,Identity Theft,11
+2021,Surat,Sexual Assault,11
+2021,Thane,Kidnapping,11
+2021,Bhopal,Domestic Violence,10
+2021,Bhopal,Fraud,10
+2021,Ghaziabad,Arson,10
+2021,Ghaziabad,Drug Offense,10
+2021,Ghaziabad,Fraud,10
+2021,Ghaziabad,Robbery,10
+2021,Indore,Domestic Violence,10
+2021,Kanpur,Assault,10
+2021,Kanpur,Domestic Violence,10
+2021,Kanpur,Homicide,10
+2021,Kanpur,Public Intoxication,10
+2021,Kanpur,Traffic Violation,10
+2021,Ludhiana,Arson,10
+2021,Ludhiana,Identity Theft,10
+2021,Ludhiana,Traffic Violation,10
+2021,Nagpur,Arson,10
+2021,Nagpur,Cybercrime,10
+2021,Nagpur,Firearm Offense,10
+2021,Nagpur,Fraud,10
+2021,Nagpur,Illegal Possession,10
+2021,Patna,Identity Theft,10
+2021,Thane,Counterfeiting,10
+2021,Thane,Cybercrime,10
+2021,Visakhapatnam,Arson,10
+2021,Visakhapatnam,Cybercrime,10
+2021,Agra,Firearm Offense,9
+2021,Agra,Illegal Possession,9
+2021,Bhopal,Arson,9
+2021,Bhopal,Counterfeiting,9
+2021,Bhopal,Public Intoxication,9
+2021,Ghaziabad,Burglary,9
+2021,Ghaziabad,Public Intoxication,9
+2021,Indore,Fraud,9
+2021,Indore,Vehicle - Stolen,9
+2021,Kanpur,Extortion,9
+2021,Kanpur,Illegal Possession,9
+2021,Kanpur,Robbery,9
+2021,Ludhiana,Sexual Assault,9
+2021,Nagpur,Sexual Assault,9
+2021,Patna,Extortion,9
+2021,Surat,Drug Offense,9
+2021,Surat,Illegal Possession,9
+2021,Surat,Shoplifting,9
+2021,Thane,Drug Offense,9
+2021,Thane,Homicide,9
+2021,Thane,Robbery,9
+2021,Thane,Vandalism,9
+2021,Visakhapatnam,Burglary,9
+2021,Visakhapatnam,Vehicle - Stolen,9
+2021,Agra,Counterfeiting,8
+2021,Agra,Drug Offense,8
+2021,Agra,Identity Theft,8
+2021,Agra,Robbery,8
+2021,Agra,Sexual Assault,8
+2021,Agra,Vandalism,8
+2021,Bhopal,Identity Theft,8
+2021,Ghaziabad,Homicide,8
+2021,Ghaziabad,Illegal Possession,8
+2021,Indore,Arson,8
+2021,Indore,Assault,8
+2021,Indore,Homicide,8
+2021,Indore,Illegal Possession,8
+2021,Jaipur,Vehicle - Stolen,8
+2021,Kalyan,Illegal Possession,8
+2021,Lucknow,Counterfeiting,8
+2021,Lucknow,Cybercrime,8
+2021,Ludhiana,Cybercrime,8
+2021,Ludhiana,Extortion,8
+2021,Ludhiana,Public Intoxication,8
+2021,Ludhiana,Robbery,8
+2021,Nagpur,Domestic Violence,8
+2021,Nagpur,Robbery,8
+2021,Patna,Counterfeiting,8
+2021,Patna,Shoplifting,8
+2021,Patna,Traffic Violation,8
+2021,Patna,Vandalism,8
+2021,Surat,Burglary,8
+2021,Surat,Vehicle - Stolen,8
+2021,Thane,Assault,8
+2021,Thane,Shoplifting,8
+2021,Varanasi,Robbery,8
+2021,Vasai,Counterfeiting,8
+2021,Vasai,Extortion,8
+2021,Vasai,Traffic Violation,8
+2021,Visakhapatnam,Firearm Offense,8
+2021,Visakhapatnam,Sexual Assault,8
+2021,Agra,Assault,7
+2021,Agra,Shoplifting,7
+2021,Bhopal,Drug Offense,7
+2021,Bhopal,Robbery,7
+2021,Ghaziabad,Sexual Assault,7
+2021,Indore,Identity Theft,7
+2021,Indore,Robbery,7
+2021,Indore,Shoplifting,7
+2021,Kanpur,Arson,7
+2021,Kanpur,Firearm Offense,7
+2021,Ludhiana,Burglary,7
+2021,Ludhiana,Domestic Violence,7
+2021,Ludhiana,Homicide,7
+2021,Ludhiana,Vandalism,7
+2021,Ludhiana,Vehicle - Stolen,7
+2021,Nagpur,Identity Theft,7
+2021,Nashik,Burglary,7
+2021,Patna,Drug Offense,7
+2021,Patna,Robbery,7
+2021,Patna,Vehicle - Stolen,7
+2021,Surat,Arson,7
+2021,Surat,Counterfeiting,7
+2021,Surat,Kidnapping,7
+2021,Thane,Fraud,7
+2021,Thane,Sexual Assault,7
+2021,Thane,Vehicle - Stolen,7
+2021,Visakhapatnam,Illegal Possession,7
+2021,Agra,Arson,6
+2021,Agra,Kidnapping,6
+2021,Agra,Traffic Violation,6
+2021,Agra,Vehicle - Stolen,6
+2021,Bhopal,Assault,6
+2021,Bhopal,Extortion,6
+2021,Faridabad,Domestic Violence,6
+2021,Faridabad,Traffic Violation,6
+2021,Ghaziabad,Cybercrime,6
+2021,Ghaziabad,Firearm Offense,6
+2021,Ghaziabad,Traffic Violation,6
+2021,Ghaziabad,Vandalism,6
+2021,Indore,Counterfeiting,6
+2021,Indore,Drug Offense,6
+2021,Indore,Kidnapping,6
+2021,Indore,Traffic Violation,6
+2021,Kalyan,Assault,6
+2021,Kanpur,Sexual Assault,6
+2021,Ludhiana,Assault,6
+2021,Ludhiana,Illegal Possession,6
+2021,Nagpur,Counterfeiting,6
+2021,Nagpur,Kidnapping,6
+2021,Nashik,Arson,6
+2021,Nashik,Identity Theft,6
+2021,Patna,Cybercrime,6
+2021,Patna,Kidnapping,6
+2021,Rajkot,Drug Offense,6
+2021,Rajkot,Illegal Possession,6
+2021,Rajkot,Robbery,6
+2021,Srinagar,Cybercrime,6
+2021,Srinagar,Domestic Violence,6
+2021,Srinagar,Extortion,6
+2021,Thane,Arson,6
+2021,Thane,Burglary,6
+2021,Thane,Domestic Violence,6
+2021,Thane,Illegal Possession,6
+2021,Thane,Public Intoxication,6
+2021,Varanasi,Arson,6
+2021,Vasai,Sexual Assault,6
+2021,Visakhapatnam,Domestic Violence,6
+2021,Visakhapatnam,Robbery,6
+2021,Visakhapatnam,Shoplifting,6
+2021,Visakhapatnam,Vandalism,6
+2021,Agra,Burglary,5
+2021,Agra,Fraud,5
+2021,Bhopal,Kidnapping,5
+2021,Bhopal,Sexual Assault,5
+2021,Bhopal,Vehicle - Stolen,5
+2021,Faridabad,Assault,5
+2021,Faridabad,Fraud,5
+2021,Faridabad,Vandalism,5
+2021,Ghaziabad,Counterfeiting,5
+2021,Ghaziabad,Identity Theft,5
+2021,Ghaziabad,Shoplifting,5
+2021,Ghaziabad,Vehicle - Stolen,5
+2021,Indore,Sexual Assault,5
+2021,Kalyan,Counterfeiting,5
+2021,Kalyan,Drug Offense,5
+2021,Kalyan,Fraud,5
+2021,Kalyan,Sexual Assault,5
+2021,Kalyan,Traffic Violation,5
+2021,Kalyan,Vandalism,5
+2021,Kanpur,Cybercrime,5
+2021,Ludhiana,Drug Offense,5
+2021,Meerut,Firearm Offense,5
+2021,Meerut,Sexual Assault,5
+2021,Meerut,Vandalism,5
+2021,Nashik,Drug Offense,5
+2021,Nashik,Sexual Assault,5
+2021,Nashik,Traffic Violation,5
+2021,Nashik,Vandalism,5
+2021,Patna,Assault,5
+2021,Patna,Firearm Offense,5
+2021,Patna,Public Intoxication,5
+2021,Srinagar,Counterfeiting,5
+2021,Srinagar,Sexual Assault,5
+2021,Srinagar,Vehicle - Stolen,5
+2021,Thane,Identity Theft,5
+2021,Thane,Traffic Violation,5
+2021,Varanasi,Extortion,5
+2021,Varanasi,Traffic Violation,5
+2021,Varanasi,Vandalism,5
+2021,Varanasi,Vehicle - Stolen,5
+2021,Vasai,Firearm Offense,5
+2021,Visakhapatnam,Drug Offense,5
+2021,Visakhapatnam,Homicide,5
+2021,Visakhapatnam,Kidnapping,5
+2021,Bhopal,Burglary,4
+2021,Bhopal,Cybercrime,4
+2021,Bhopal,Firearm Offense,4
+2021,Bhopal,Homicide,4
+2021,Faridabad,Arson,4
+2021,Faridabad,Counterfeiting,4
+2021,Faridabad,Cybercrime,4
+2021,Faridabad,Homicide,4
+2021,Faridabad,Kidnapping,4
+2021,Faridabad,Public Intoxication,4
+2021,Ghaziabad,Kidnapping,4
+2021,Indore,Public Intoxication,4
+2021,Meerut,Assault,4
+2021,Meerut,Drug Offense,4
+2021,Nashik,Cybercrime,4
+2021,Nashik,Vehicle - Stolen,4
+2021,Patna,Homicide,4
+2021,Rajkot,Cybercrime,4
+2021,Rajkot,Domestic Violence,4
+2021,Srinagar,Assault,4
+2021,Srinagar,Drug Offense,4
+2021,Srinagar,Homicide,4
+2021,Srinagar,Kidnapping,4
+2021,Srinagar,Public Intoxication,4
+2021,Srinagar,Robbery,4
+2021,Thane,Firearm Offense,4
+2021,Varanasi,Assault,4
+2021,Varanasi,Burglary,4
+2021,Varanasi,Fraud,4
+2021,Varanasi,Homicide,4
+2021,Varanasi,Kidnapping,4
+2021,Vasai,Arson,4
+2021,Vasai,Burglary,4
+2021,Vasai,Cybercrime,4
+2021,Vasai,Drug Offense,4
+2021,Vasai,Fraud,4
+2021,Vasai,Identity Theft,4
+2021,Vasai,Public Intoxication,4
+2021,Vasai,Vandalism,4
+2021,Visakhapatnam,Extortion,4
+2021,Visakhapatnam,Identity Theft,4
+2021,Visakhapatnam,Public Intoxication,4
+2021,Agra,Homicide,3
+2021,Bhopal,Traffic Violation,3
+2021,Faridabad,Burglary,3
+2021,Faridabad,Firearm Offense,3
+2021,Faridabad,Identity Theft,3
+2021,Faridabad,Illegal Possession,3
+2021,Faridabad,Vehicle - Stolen,3
+2021,Indore,Extortion,3
+2021,Kalyan,Domestic Violence,3
+2021,Kalyan,Firearm Offense,3
+2021,Kalyan,Robbery,3
+2021,Kalyan,Vehicle - Stolen,3
+2021,Ludhiana,Counterfeiting,3
+2021,Meerut,Domestic Violence,3
+2021,Meerut,Extortion,3
+2021,Meerut,Homicide,3
+2021,Meerut,Robbery,3
+2021,Meerut,Traffic Violation,3
+2021,Nashik,Assault,3
+2021,Nashik,Counterfeiting,3
+2021,Nashik,Firearm Offense,3
+2021,Nashik,Fraud,3
+2021,Nashik,Kidnapping,3
+2021,Nashik,Public Intoxication,3
+2021,Patna,Burglary,3
+2021,Patna,Illegal Possession,3
+2021,Rajkot,Arson,3
+2021,Rajkot,Burglary,3
+2021,Rajkot,Homicide,3
+2021,Rajkot,Kidnapping,3
+2021,Rajkot,Sexual Assault,3
+2021,Rajkot,Shoplifting,3
+2021,Rajkot,Traffic Violation,3
+2021,Rajkot,Vandalism,3
+2021,Rajkot,Vehicle - Stolen,3
+2021,Srinagar,Arson,3
+2021,Srinagar,Identity Theft,3
+2021,Srinagar,Shoplifting,3
+2021,Srinagar,Traffic Violation,3
+2021,Thane,Extortion,3
+2021,Varanasi,Cybercrime,3
+2021,Varanasi,Domestic Violence,3
+2021,Varanasi,Drug Offense,3
+2021,Vasai,Shoplifting,3
+2021,Agra,Cybercrime,2
+2021,Faridabad,Extortion,2
+2021,Faridabad,Shoplifting,2
+2021,Ghaziabad,Assault,2
+2021,Indore,Vandalism,2
+2021,Kalyan,Extortion,2
+2021,Kalyan,Homicide,2
+2021,Kalyan,Identity Theft,2
+2021,Kalyan,Public Intoxication,2
+2021,Kalyan,Shoplifting,2
+2021,Meerut,Arson,2
+2021,Meerut,Cybercrime,2
+2021,Meerut,Illegal Possession,2
+2021,Meerut,Kidnapping,2
+2021,Meerut,Shoplifting,2
+2021,Nashik,Domestic Violence,2
+2021,Nashik,Extortion,2
+2021,Nashik,Shoplifting,2
+2021,Rajkot,Extortion,2
+2021,Rajkot,Fraud,2
+2021,Rajkot,Identity Theft,2
+2021,Srinagar,Burglary,2
+2021,Srinagar,Firearm Offense,2
+2021,Srinagar,Vandalism,2
+2021,Varanasi,Firearm Offense,2
+2021,Varanasi,Illegal Possession,2
+2021,Varanasi,Public Intoxication,2
+2021,Varanasi,Shoplifting,2
+2021,Vasai,Assault,2
+2021,Vasai,Domestic Violence,2
+2021,Vasai,Robbery,2
+2021,Vasai,Vehicle - Stolen,2
+2021,Visakhapatnam,Counterfeiting,2
+2021,Faridabad,Drug Offense,1
+2021,Faridabad,Robbery,1
+2021,Faridabad,Sexual Assault,1
+2021,Kalyan,Arson,1
+2021,Kalyan,Burglary,1
+2021,Kalyan,Cybercrime,1
+2021,Kalyan,Kidnapping,1
+2021,Meerut,Counterfeiting,1
+2021,Meerut,Fraud,1
+2021,Meerut,Identity Theft,1
+2021,Meerut,Public Intoxication,1
+2021,Nashik,Homicide,1
+2021,Nashik,Illegal Possession,1
+2021,Nashik,Robbery,1
+2021,Rajkot,Assault,1
+2021,Rajkot,Counterfeiting,1
+2021,Rajkot,Firearm Offense,1
+2021,Rajkot,Public Intoxication,1
+2021,Srinagar,Illegal Possession,1
+2021,Varanasi,Counterfeiting,1
+2021,Varanasi,Identity Theft,1
+2021,Varanasi,Sexual Assault,1
+2021,Vasai,Homicide,1
+2021,Vasai,Illegal Possession,1
+2021,Vasai,Kidnapping,1
+2022,Delhi,Drug Offense,75
+2022,Delhi,Domestic Violence,73
+2022,Delhi,Firearm Offense,72
+2022,Delhi,Cybercrime,70
+2022,Mumbai,Shoplifting,68
+2022,Delhi,Robbery,66
+2022,Mumbai,Sexual Assault,66
+2022,Delhi,Vandalism,65
+2022,Delhi,Assault,64
+2022,Delhi,Fraud,64
+2022,Delhi,Burglary,63
+2022,Delhi,Counterfeiting,58
+2022,Mumbai,Burglary,57
+2022,Delhi,Public Intoxication,56
+2022,Delhi,Identity Theft,52
+2022,Delhi,Sexual Assault,52
+2022,Delhi,Homicide,51
+2022,Mumbai,Counterfeiting,51
+2022,Delhi,Shoplifting,50
+2022,Mumbai,Robbery,50
+2022,Bangalore,Extortion,49
+2022,Delhi,Illegal Possession,49
+2022,Delhi,Kidnapping,49
+2022,Delhi,Vehicle - Stolen,49
+2022,Delhi,Arson,48
+2022,Bangalore,Illegal Possession,47
+2022,Mumbai,Fraud,47
+2022,Mumbai,Homicide,47
+2022,Mumbai,Vandalism,47
+2022,Mumbai,Identity Theft,46
+2022,Mumbai,Public Intoxication,46
+2022,Bangalore,Firearm Offense,45
+2022,Mumbai,Arson,45
+2022,Bangalore,Sexual Assault,44
+2022,Delhi,Traffic Violation,44
+2022,Mumbai,Traffic Violation,44
+2022,Bangalore,Arson,43
+2022,Hyderabad,Vehicle - Stolen,43
+2022,Mumbai,Illegal Possession,43
+2022,Bangalore,Public Intoxication,41
+2022,Mumbai,Cybercrime,41
+2022,Mumbai,Firearm Offense,41
+2022,Mumbai,Kidnapping,41
+2022,Mumbai,Vehicle - Stolen,41
+2022,Bangalore,Shoplifting,39
+2022,Bangalore,Vandalism,39
+2022,Mumbai,Domestic Violence,39
+2022,Bangalore,Cybercrime,38
+2022,Bangalore,Homicide,38
+2022,Bangalore,Kidnapping,38
+2022,Delhi,Extortion,38
+2022,Mumbai,Drug Offense,38
+2022,Bangalore,Vehicle - Stolen,37
+2022,Hyderabad,Arson,37
+2022,Chennai,Kidnapping,36
+2022,Hyderabad,Domestic Violence,36
+2022,Bangalore,Assault,35
+2022,Bangalore,Fraud,35
+2022,Bangalore,Identity Theft,35
+2022,Chennai,Burglary,35
+2022,Hyderabad,Identity Theft,35
+2022,Mumbai,Assault,35
+2022,Bangalore,Domestic Violence,34
+2022,Bangalore,Drug Offense,34
+2022,Hyderabad,Kidnapping,34
+2022,Hyderabad,Robbery,34
+2022,Bangalore,Counterfeiting,33
+2022,Chennai,Counterfeiting,32
+2022,Chennai,Firearm Offense,32
+2022,Hyderabad,Burglary,32
+2022,Kolkata,Domestic Violence,32
+2022,Mumbai,Extortion,32
+2022,Chennai,Identity Theft,31
+2022,Kolkata,Arson,31
+2022,Kolkata,Burglary,31
+2022,Kolkata,Public Intoxication,31
+2022,Kolkata,Traffic Violation,31
+2022,Bangalore,Burglary,30
+2022,Chennai,Arson,30
+2022,Hyderabad,Fraud,30
+2022,Hyderabad,Illegal Possession,30
+2022,Kolkata,Illegal Possession,30
+2022,Chennai,Drug Offense,29
+2022,Chennai,Robbery,29
+2022,Chennai,Vehicle - Stolen,29
+2022,Hyderabad,Assault,29
+2022,Hyderabad,Homicide,29
+2022,Kolkata,Cybercrime,29
+2022,Kolkata,Kidnapping,29
+2022,Ahmedabad,Assault,28
+2022,Bangalore,Robbery,28
+2022,Chennai,Domestic Violence,28
+2022,Chennai,Homicide,28
+2022,Hyderabad,Counterfeiting,28
+2022,Hyderabad,Public Intoxication,28
+2022,Kolkata,Firearm Offense,28
+2022,Kolkata,Homicide,28
+2022,Kolkata,Sexual Assault,28
+2022,Kolkata,Vandalism,28
+2022,Pune,Burglary,28
+2022,Pune,Cybercrime,28
+2022,Pune,Kidnapping,28
+2022,Ahmedabad,Sexual Assault,27
+2022,Bangalore,Traffic Violation,27
+2022,Chennai,Sexual Assault,27
+2022,Chennai,Vandalism,27
+2022,Hyderabad,Vandalism,27
+2022,Pune,Robbery,27
+2022,Chennai,Cybercrime,26
+2022,Chennai,Fraud,26
+2022,Hyderabad,Drug Offense,26
+2022,Hyderabad,Extortion,26
+2022,Hyderabad,Firearm Offense,26
+2022,Kolkata,Fraud,26
+2022,Pune,Extortion,26
+2022,Pune,Homicide,26
+2022,Kolkata,Shoplifting,25
+2022,Pune,Identity Theft,25
+2022,Pune,Illegal Possession,25
+2022,Chennai,Illegal Possession,24
+2022,Chennai,Traffic Violation,24
+2022,Hyderabad,Sexual Assault,24
+2022,Jaipur,Traffic Violation,24
+2022,Kolkata,Assault,24
+2022,Kolkata,Counterfeiting,24
+2022,Pune,Arson,24
+2022,Pune,Domestic Violence,24
+2022,Pune,Shoplifting,24
+2022,Chennai,Public Intoxication,23
+2022,Hyderabad,Traffic Violation,23
+2022,Kolkata,Drug Offense,23
+2022,Kolkata,Robbery,23
+2022,Chennai,Extortion,22
+2022,Chennai,Shoplifting,22
+2022,Ahmedabad,Kidnapping,21
+2022,Ahmedabad,Traffic Violation,21
+2022,Lucknow,Shoplifting,21
+2022,Ahmedabad,Illegal Possession,20
+2022,Ahmedabad,Public Intoxication,20
+2022,Ahmedabad,Robbery,20
+2022,Kanpur,Public Intoxication,20
+2022,Kolkata,Extortion,20
+2022,Pune,Drug Offense,20
+2022,Pune,Vandalism,20
+2022,Ahmedabad,Vandalism,19
+2022,Chennai,Assault,19
+2022,Hyderabad,Cybercrime,19
+2022,Jaipur,Robbery,19
+2022,Pune,Assault,19
+2022,Pune,Firearm Offense,19
+2022,Pune,Sexual Assault,19
+2022,Pune,Vehicle - Stolen,19
+2022,Ahmedabad,Burglary,18
+2022,Jaipur,Counterfeiting,18
+2022,Kanpur,Assault,18
+2022,Nagpur,Burglary,18
+2022,Pune,Public Intoxication,18
+2022,Ahmedabad,Domestic Violence,17
+2022,Ahmedabad,Drug Offense,17
+2022,Jaipur,Cybercrime,17
+2022,Jaipur,Drug Offense,17
+2022,Jaipur,Homicide,17
+2022,Jaipur,Sexual Assault,17
+2022,Kolkata,Vehicle - Stolen,17
+2022,Lucknow,Drug Offense,17
+2022,Lucknow,Firearm Offense,17
+2022,Pune,Counterfeiting,17
+2022,Pune,Traffic Violation,17
+2022,Ahmedabad,Identity Theft,16
+2022,Ahmedabad,Shoplifting,16
+2022,Jaipur,Public Intoxication,16
+2022,Kanpur,Homicide,16
+2022,Kanpur,Kidnapping,16
+2022,Kanpur,Vandalism,16
+2022,Lucknow,Domestic Violence,16
+2022,Lucknow,Fraud,16
+2022,Lucknow,Identity Theft,16
+2022,Lucknow,Kidnapping,16
+2022,Lucknow,Public Intoxication,16
+2022,Lucknow,Traffic Violation,16
+2022,Pune,Fraud,16
+2022,Ahmedabad,Counterfeiting,15
+2022,Ahmedabad,Cybercrime,15
+2022,Ahmedabad,Firearm Offense,15
+2022,Jaipur,Domestic Violence,15
+2022,Jaipur,Illegal Possession,15
+2022,Jaipur,Vandalism,15
+2022,Kanpur,Drug Offense,15
+2022,Kanpur,Firearm Offense,15
+2022,Kolkata,Identity Theft,15
+2022,Lucknow,Arson,15
+2022,Lucknow,Assault,15
+2022,Lucknow,Vandalism,15
+2022,Nagpur,Cybercrime,15
+2022,Nagpur,Extortion,15
+2022,Nagpur,Illegal Possession,15
+2022,Nagpur,Vandalism,15
+2022,Surat,Robbery,15
+2022,Ahmedabad,Fraud,14
+2022,Jaipur,Arson,14
+2022,Jaipur,Assault,14
+2022,Jaipur,Burglary,14
+2022,Jaipur,Vehicle - Stolen,14
+2022,Lucknow,Homicide,14
+2022,Lucknow,Robbery,14
+2022,Nagpur,Domestic Violence,14
+2022,Nagpur,Shoplifting,14
+2022,Surat,Domestic Violence,14
+2022,Surat,Identity Theft,14
+2022,Surat,Traffic Violation,14
+2022,Surat,Vandalism,14
+2022,Agra,Extortion,13
+2022,Ahmedabad,Arson,13
+2022,Ahmedabad,Vehicle - Stolen,13
+2022,Ghaziabad,Traffic Violation,13
+2022,Jaipur,Fraud,13
+2022,Kanpur,Domestic Violence,13
+2022,Kanpur,Identity Theft,13
+2022,Kanpur,Robbery,13
+2022,Kanpur,Vehicle - Stolen,13
+2022,Lucknow,Extortion,13
+2022,Ludhiana,Fraud,13
+2022,Nagpur,Sexual Assault,13
+2022,Surat,Cybercrime,13
+2022,Surat,Fraud,13
+2022,Surat,Homicide,13
+2022,Surat,Shoplifting,13
+2022,Agra,Arson,12
+2022,Agra,Vehicle - Stolen,12
+2022,Hyderabad,Shoplifting,12
+2022,Jaipur,Extortion,12
+2022,Jaipur,Firearm Offense,12
+2022,Kalyan,Public Intoxication,12
+2022,Kanpur,Arson,12
+2022,Kanpur,Cybercrime,12
+2022,Lucknow,Sexual Assault,12
+2022,Nagpur,Arson,12
+2022,Nagpur,Drug Offense,12
+2022,Nagpur,Firearm Offense,12
+2022,Nagpur,Vehicle - Stolen,12
+2022,Surat,Counterfeiting,12
+2022,Visakhapatnam,Cybercrime,12
+2022,Indore,Vandalism,11
+2022,Kanpur,Fraud,11
+2022,Kanpur,Traffic Violation,11
+2022,Ludhiana,Arson,11
+2022,Ludhiana,Extortion,11
+2022,Ludhiana,Sexual Assault,11
+2022,Nagpur,Assault,11
+2022,Nagpur,Public Intoxication,11
+2022,Nagpur,Traffic Violation,11
+2022,Surat,Assault,11
+2022,Surat,Drug Offense,11
+2022,Surat,Extortion,11
+2022,Thane,Burglary,11
+2022,Thane,Extortion,11
+2022,Thane,Sexual Assault,11
+2022,Visakhapatnam,Identity Theft,11
+2022,Visakhapatnam,Traffic Violation,11
+2022,Agra,Shoplifting,10
+2022,Agra,Traffic Violation,10
+2022,Ahmedabad,Extortion,10
+2022,Ahmedabad,Homicide,10
+2022,Bhopal,Domestic Violence,10
+2022,Bhopal,Illegal Possession,10
+2022,Bhopal,Traffic Violation,10
+2022,Ghaziabad,Assault,10
+2022,Indore,Counterfeiting,10
+2022,Indore,Fraud,10
+2022,Indore,Homicide,10
+2022,Indore,Public Intoxication,10
+2022,Jaipur,Identity Theft,10
+2022,Kanpur,Counterfeiting,10
+2022,Kanpur,Illegal Possession,10
+2022,Ludhiana,Homicide,10
+2022,Ludhiana,Illegal Possession,10
+2022,Ludhiana,Shoplifting,10
+2022,Nagpur,Counterfeiting,10
+2022,Nagpur,Kidnapping,10
+2022,Patna,Extortion,10
+2022,Patna,Firearm Offense,10
+2022,Patna,Sexual Assault,10
+2022,Surat,Arson,10
+2022,Surat,Illegal Possession,10
+2022,Surat,Kidnapping,10
+2022,Surat,Vehicle - Stolen,10
+2022,Thane,Public Intoxication,10
+2022,Thane,Robbery,10
+2022,Visakhapatnam,Fraud,10
+2022,Agra,Cybercrime,9
+2022,Agra,Homicide,9
+2022,Agra,Public Intoxication,9
+2022,Agra,Robbery,9
+2022,Bhopal,Homicide,9
+2022,Bhopal,Public Intoxication,9
+2022,Ghaziabad,Burglary,9
+2022,Ghaziabad,Domestic Violence,9
+2022,Ghaziabad,Kidnapping,9
+2022,Ghaziabad,Vandalism,9
+2022,Indore,Arson,9
+2022,Indore,Assault,9
+2022,Indore,Traffic Violation,9
+2022,Jaipur,Kidnapping,9
+2022,Kalyan,Traffic Violation,9
+2022,Kanpur,Burglary,9
+2022,Kanpur,Sexual Assault,9
+2022,Kanpur,Shoplifting,9
+2022,Lucknow,Burglary,9
+2022,Lucknow,Counterfeiting,9
+2022,Lucknow,Cybercrime,9
+2022,Lucknow,Illegal Possession,9
+2022,Meerut,Sexual Assault,9
+2022,Nagpur,Robbery,9
+2022,Nashik,Kidnapping,9
+2022,Patna,Arson,9
+2022,Patna,Identity Theft,9
+2022,Patna,Kidnapping,9
+2022,Patna,Traffic Violation,9
+2022,Surat,Burglary,9
+2022,Thane,Arson,9
+2022,Visakhapatnam,Arson,9
+2022,Visakhapatnam,Firearm Offense,9
+2022,Visakhapatnam,Vehicle - Stolen,9
+2022,Agra,Assault,8
+2022,Agra,Counterfeiting,8
+2022,Agra,Identity Theft,8
+2022,Agra,Sexual Assault,8
+2022,Bhopal,Identity Theft,8
+2022,Ghaziabad,Shoplifting,8
+2022,Indore,Robbery,8
+2022,Kalyan,Fraud,8
+2022,Ludhiana,Assault,8
+2022,Ludhiana,Robbery,8
+2022,Meerut,Traffic Violation,8
+2022,Nagpur,Homicide,8
+2022,Nashik,Assault,8
+2022,Patna,Assault,8
+2022,Patna,Homicide,8
+2022,Patna,Illegal Possession,8
+2022,Patna,Public Intoxication,8
+2022,Srinagar,Illegal Possession,8
+2022,Surat,Firearm Offense,8
+2022,Thane,Firearm Offense,8
+2022,Thane,Homicide,8
+2022,Thane,Kidnapping,8
+2022,Visakhapatnam,Kidnapping,8
+2022,Visakhapatnam,Sexual Assault,8
+2022,Visakhapatnam,Vandalism,8
+2022,Agra,Kidnapping,7
+2022,Bhopal,Arson,7
+2022,Bhopal,Cybercrime,7
+2022,Faridabad,Identity Theft,7
+2022,Ghaziabad,Counterfeiting,7
+2022,Ghaziabad,Public Intoxication,7
+2022,Ghaziabad,Robbery,7
+2022,Ghaziabad,Sexual Assault,7
+2022,Indore,Cybercrime,7
+2022,Indore,Extortion,7
+2022,Indore,Firearm Offense,7
+2022,Jaipur,Shoplifting,7
+2022,Kanpur,Extortion,7
+2022,Lucknow,Vehicle - Stolen,7
+2022,Ludhiana,Domestic Violence,7
+2022,Ludhiana,Drug Offense,7
+2022,Ludhiana,Vandalism,7
+2022,Nagpur,Identity Theft,7
+2022,Patna,Burglary,7
+2022,Patna,Vehicle - Stolen,7
+2022,Surat,Public Intoxication,7
+2022,Surat,Sexual Assault,7
+2022,Thane,Counterfeiting,7
+2022,Thane,Traffic Violation,7
+2022,Varanasi,Burglary,7
+2022,Varanasi,Public Intoxication,7
+2022,Vasai,Traffic Violation,7
+2022,Visakhapatnam,Burglary,7
+2022,Visakhapatnam,Extortion,7
+2022,Agra,Domestic Violence,6
+2022,Agra,Drug Offense,6
+2022,Bhopal,Assault,6
+2022,Bhopal,Drug Offense,6
+2022,Faridabad,Kidnapping,6
+2022,Faridabad,Vandalism,6
+2022,Ghaziabad,Drug Offense,6
+2022,Ghaziabad,Extortion,6
+2022,Ghaziabad,Firearm Offense,6
+2022,Indore,Burglary,6
+2022,Indore,Domestic Violence,6
+2022,Indore,Drug Offense,6
+2022,Indore,Identity Theft,6
+2022,Indore,Sexual Assault,6
+2022,Indore,Vehicle - Stolen,6
+2022,Ludhiana,Burglary,6
+2022,Ludhiana,Firearm Offense,6
+2022,Ludhiana,Identity Theft,6
+2022,Ludhiana,Public Intoxication,6
+2022,Ludhiana,Traffic Violation,6
+2022,Meerut,Fraud,6
+2022,Nagpur,Fraud,6
+2022,Nashik,Drug Offense,6
+2022,Nashik,Homicide,6
+2022,Patna,Cybercrime,6
+2022,Patna,Vandalism,6
+2022,Rajkot,Domestic Violence,6
+2022,Rajkot,Extortion,6
+2022,Rajkot,Shoplifting,6
+2022,Srinagar,Drug Offense,6
+2022,Srinagar,Fraud,6
+2022,Srinagar,Identity Theft,6
+2022,Thane,Cybercrime,6
+2022,Thane,Domestic Violence,6
+2022,Thane,Illegal Possession,6
+2022,Thane,Vehicle - Stolen,6
+2022,Varanasi,Arson,6
+2022,Varanasi,Extortion,6
+2022,Varanasi,Fraud,6
+2022,Varanasi,Kidnapping,6
+2022,Vasai,Drug Offense,6
+2022,Vasai,Kidnapping,6
+2022,Vasai,Public Intoxication,6
+2022,Visakhapatnam,Counterfeiting,6
+2022,Visakhapatnam,Domestic Violence,6
+2022,Visakhapatnam,Illegal Possession,6
+2022,Agra,Fraud,5
+2022,Agra,Illegal Possession,5
+2022,Bhopal,Firearm Offense,5
+2022,Bhopal,Fraud,5
+2022,Bhopal,Sexual Assault,5
+2022,Faridabad,Firearm Offense,5
+2022,Faridabad,Robbery,5
+2022,Faridabad,Sexual Assault,5
+2022,Faridabad,Shoplifting,5
+2022,Ghaziabad,Homicide,5
+2022,Ghaziabad,Illegal Possession,5
+2022,Indore,Illegal Possession,5
+2022,Kalyan,Assault,5
+2022,Kalyan,Cybercrime,5
+2022,Kalyan,Extortion,5
+2022,Kalyan,Homicide,5
+2022,Ludhiana,Cybercrime,5
+2022,Meerut,Arson,5
+2022,Meerut,Assault,5
+2022,Meerut,Cybercrime,5
+2022,Meerut,Domestic Violence,5
+2022,Meerut,Homicide,5
+2022,Meerut,Robbery,5
+2022,Nashik,Arson,5
+2022,Nashik,Counterfeiting,5
+2022,Nashik,Domestic Violence,5
+2022,Nashik,Firearm Offense,5
+2022,Nashik,Illegal Possession,5
+2022,Nashik,Public Intoxication,5
+2022,Nashik,Sexual Assault,5
+2022,Patna,Domestic Violence,5
+2022,Patna,Shoplifting,5
+2022,Rajkot,Homicide,5
+2022,Rajkot,Vehicle - Stolen,5
+2022,Srinagar,Burglary,5
+2022,Srinagar,Counterfeiting,5
+2022,Srinagar,Kidnapping,5
+2022,Srinagar,Traffic Violation,5
+2022,Srinagar,Vehicle - Stolen,5
+2022,Thane,Shoplifting,5
+2022,Varanasi,Counterfeiting,5
+2022,Varanasi,Identity Theft,5
+2022,Varanasi,Illegal Possession,5
+2022,Varanasi,Shoplifting,5
+2022,Vasai,Assault,5
+2022,Vasai,Fraud,5
+2022,Vasai,Homicide,5
+2022,Vasai,Identity Theft,5
+2022,Vasai,Sexual Assault,5
+2022,Visakhapatnam,Drug Offense,5
+2022,Visakhapatnam,Public Intoxication,5
+2022,Visakhapatnam,Robbery,5
+2022,Agra,Burglary,4
+2022,Agra,Firearm Offense,4
+2022,Agra,Vandalism,4
+2022,Bhopal,Counterfeiting,4
+2022,Bhopal,Extortion,4
+2022,Bhopal,Robbery,4
+2022,Bhopal,Shoplifting,4
+2022,Bhopal,Vandalism,4
+2022,Bhopal,Vehicle - Stolen,4
+2022,Faridabad,Arson,4
+2022,Faridabad,Burglary,4
+2022,Faridabad,Extortion,4
+2022,Faridabad,Illegal Possession,4
+2022,Faridabad,Vehicle - Stolen,4
+2022,Ghaziabad,Arson,4
+2022,Ghaziabad,Cybercrime,4
+2022,Ghaziabad,Fraud,4
+2022,Ghaziabad,Identity Theft,4
+2022,Ghaziabad,Vehicle - Stolen,4
+2022,Kalyan,Counterfeiting,4
+2022,Kalyan,Domestic Violence,4
+2022,Kalyan,Drug Offense,4
+2022,Kalyan,Kidnapping,4
+2022,Kalyan,Robbery,4
+2022,Kalyan,Shoplifting,4
+2022,Kalyan,Vandalism,4
+2022,Kalyan,Vehicle - Stolen,4
+2022,Meerut,Counterfeiting,4
+2022,Meerut,Extortion,4
+2022,Meerut,Identity Theft,4
+2022,Meerut,Illegal Possession,4
+2022,Meerut,Kidnapping,4
+2022,Nashik,Cybercrime,4
+2022,Nashik,Traffic Violation,4
+2022,Nashik,Vehicle - Stolen,4
+2022,Patna,Counterfeiting,4
+2022,Patna,Fraud,4
+2022,Patna,Robbery,4
+2022,Rajkot,Fraud,4
+2022,Rajkot,Illegal Possession,4
+2022,Rajkot,Public Intoxication,4
+2022,Rajkot,Robbery,4
+2022,Rajkot,Sexual Assault,4
+2022,Rajkot,Traffic Violation,4
+2022,Srinagar,Public Intoxication,4
+2022,Srinagar,Vandalism,4
+2022,Thane,Drug Offense,4
+2022,Thane,Fraud,4
+2022,Thane,Identity Theft,4
+2022,Varanasi,Cybercrime,4
+2022,Varanasi,Domestic Violence,4
+2022,Varanasi,Vandalism,4
+2022,Vasai,Burglary,4
+2022,Vasai,Illegal Possession,4
+2022,Vasai,Vandalism,4
+2022,Visakhapatnam,Assault,4
+2022,Visakhapatnam,Homicide,4
+2022,Bhopal,Burglary,3
+2022,Bhopal,Kidnapping,3
+2022,Faridabad,Assault,3
+2022,Faridabad,Domestic Violence,3
+2022,Faridabad,Fraud,3
+2022,Faridabad,Public Intoxication,3
+2022,Indore,Kidnapping,3
+2022,Indore,Shoplifting,3
+2022,Kalyan,Firearm Offense,3
+2022,Kalyan,Illegal Possession,3
+2022,Ludhiana,Counterfeiting,3
+2022,Ludhiana,Kidnapping,3
+2022,Ludhiana,Vehicle - Stolen,3
+2022,Meerut,Firearm Offense,3
+2022,Meerut,Shoplifting,3
+2022,Nashik,Burglary,3
+2022,Nashik,Extortion,3
+2022,Rajkot,Assault,3
+2022,Rajkot,Kidnapping,3
+2022,Srinagar,Assault,3
+2022,Srinagar,Cybercrime,3
+2022,Srinagar,Extortion,3
+2022,Srinagar,Firearm Offense,3
+2022,Srinagar,Homicide,3
+2022,Srinagar,Robbery,3
+2022,Srinagar,Shoplifting,3
+2022,Thane,Vandalism,3
+2022,Varanasi,Assault,3
+2022,Varanasi,Firearm Offense,3
+2022,Varanasi,Traffic Violation,3
+2022,Varanasi,Vehicle - Stolen,3
+2022,Vasai,Arson,3
+2022,Vasai,Cybercrime,3
+2022,Vasai,Extortion,3
+2022,Vasai,Robbery,3
+2022,Vasai,Shoplifting,3
+2022,Vasai,Vehicle - Stolen,3
+2022,Visakhapatnam,Shoplifting,3
+2022,Faridabad,Counterfeiting,2
+2022,Faridabad,Drug Offense,2
+2022,Kalyan,Arson,2
+2022,Kalyan,Burglary,2
+2022,Kalyan,Identity Theft,2
+2022,Meerut,Public Intoxication,2
+2022,Meerut,Vandalism,2
+2022,Meerut,Vehicle - Stolen,2
+2022,Nashik,Fraud,2
+2022,Nashik,Robbery,2
+2022,Nashik,Shoplifting,2
+2022,Nashik,Vandalism,2
+2022,Patna,Drug Offense,2
+2022,Rajkot,Arson,2
+2022,Rajkot,Burglary,2
+2022,Rajkot,Counterfeiting,2
+2022,Rajkot,Drug Offense,2
+2022,Rajkot,Identity Theft,2
+2022,Thane,Assault,2
+2022,Varanasi,Drug Offense,2
+2022,Vasai,Firearm Offense,2
+2022,Faridabad,Cybercrime,1
+2022,Faridabad,Traffic Violation,1
+2022,Kalyan,Sexual Assault,1
+2022,Meerut,Burglary,1
+2022,Nashik,Identity Theft,1
+2022,Rajkot,Cybercrime,1
+2022,Rajkot,Firearm Offense,1
+2022,Rajkot,Vandalism,1
+2022,Srinagar,Arson,1
+2022,Srinagar,Domestic Violence,1
+2022,Srinagar,Sexual Assault,1
+2022,Varanasi,Homicide,1
+2022,Varanasi,Sexual Assault,1
+2022,Vasai,Counterfeiting,1
+2022,Vasai,Domestic Violence,1
+2023,Delhi,Drug Offense,74
+2023,Delhi,Identity Theft,62
+2023,Delhi,Extortion,60
+2023,Mumbai,Assault,60
+2023,Mumbai,Identity Theft,59
+2023,Delhi,Cybercrime,57
+2023,Delhi,Illegal Possession,56
+2023,Delhi,Vandalism,56
+2023,Mumbai,Drug Offense,56
+2023,Delhi,Vehicle - Stolen,55
+2023,Mumbai,Kidnapping,55
+2023,Delhi,Fraud,54
+2023,Mumbai,Vehicle - Stolen,54
+2023,Mumbai,Domestic Violence,53
+2023,Mumbai,Homicide,53
+2023,Bangalore,Public Intoxication,52
+2023,Delhi,Firearm Offense,52
+2023,Delhi,Robbery,52
+2023,Mumbai,Illegal Possession,52
+2023,Delhi,Counterfeiting,51
+2023,Mumbai,Robbery,51
+2023,Delhi,Arson,50
+2023,Mumbai,Shoplifting,50
+2023,Delhi,Homicide,49
+2023,Delhi,Kidnapping,49
+2023,Delhi,Public Intoxication,49
+2023,Delhi,Sexual Assault,49
+2023,Bangalore,Burglary,48
+2023,Delhi,Shoplifting,48
+2023,Mumbai,Arson,48
+2023,Mumbai,Cybercrime,48
+2023,Mumbai,Sexual Assault,47
+2023,Mumbai,Traffic Violation,47
+2023,Bangalore,Arson,45
+2023,Mumbai,Public Intoxication,45
+2023,Delhi,Burglary,44
+2023,Mumbai,Fraud,44
+2023,Mumbai,Vandalism,44
+2023,Bangalore,Vehicle - Stolen,43
+2023,Delhi,Traffic Violation,43
+2023,Mumbai,Counterfeiting,43
+2023,Bangalore,Robbery,42
+2023,Hyderabad,Illegal Possession,42
+2023,Mumbai,Extortion,42
+2023,Mumbai,Firearm Offense,42
+2023,Bangalore,Identity Theft,40
+2023,Bangalore,Counterfeiting,39
+2023,Bangalore,Extortion,39
+2023,Bangalore,Traffic Violation,39
+2023,Delhi,Domestic Violence,38
+2023,Bangalore,Fraud,37
+2023,Delhi,Assault,37
+2023,Hyderabad,Arson,37
+2023,Kolkata,Burglary,37
+2023,Ahmedabad,Assault,36
+2023,Bangalore,Homicide,36
+2023,Hyderabad,Traffic Violation,36
+2023,Mumbai,Burglary,36
+2023,Bangalore,Domestic Violence,35
+2023,Bangalore,Illegal Possession,35
+2023,Bangalore,Sexual Assault,35
+2023,Hyderabad,Drug Offense,35
+2023,Kolkata,Fraud,35
+2023,Bangalore,Vandalism,34
+2023,Chennai,Kidnapping,34
+2023,Hyderabad,Counterfeiting,34
+2023,Hyderabad,Firearm Offense,34
+2023,Pune,Vandalism,34
+2023,Bangalore,Assault,33
+2023,Chennai,Extortion,33
+2023,Chennai,Public Intoxication,33
+2023,Hyderabad,Burglary,33
+2023,Hyderabad,Cybercrime,33
+2023,Hyderabad,Homicide,33
+2023,Hyderabad,Identity Theft,33
+2023,Bangalore,Drug Offense,32
+2023,Bangalore,Firearm Offense,32
+2023,Hyderabad,Public Intoxication,32
+2023,Hyderabad,Vandalism,32
+2023,Chennai,Burglary,31
+2023,Pune,Drug Offense,31
+2023,Pune,Extortion,31
+2023,Bangalore,Cybercrime,30
+2023,Bangalore,Kidnapping,30
+2023,Hyderabad,Shoplifting,30
+2023,Pune,Domestic Violence,30
+2023,Chennai,Fraud,29
+2023,Chennai,Homicide,29
+2023,Hyderabad,Domestic Violence,29
+2023,Hyderabad,Extortion,29
+2023,Kolkata,Counterfeiting,29
+2023,Kolkata,Traffic Violation,29
+2023,Pune,Vehicle - Stolen,29
+2023,Chennai,Robbery,28
+2023,Chennai,Shoplifting,28
+2023,Chennai,Vehicle - Stolen,28
+2023,Kolkata,Shoplifting,28
+2023,Pune,Counterfeiting,28
+2023,Hyderabad,Assault,27
+2023,Hyderabad,Fraud,27
+2023,Hyderabad,Kidnapping,27
+2023,Hyderabad,Sexual Assault,27
+2023,Kolkata,Domestic Violence,27
+2023,Kolkata,Drug Offense,27
+2023,Kolkata,Kidnapping,27
+2023,Kolkata,Robbery,27
+2023,Ahmedabad,Firearm Offense,26
+2023,Bangalore,Shoplifting,26
+2023,Chennai,Assault,26
+2023,Chennai,Drug Offense,26
+2023,Chennai,Identity Theft,26
+2023,Hyderabad,Robbery,26
+2023,Hyderabad,Vehicle - Stolen,26
+2023,Kolkata,Extortion,26
+2023,Pune,Illegal Possession,26
+2023,Ahmedabad,Cybercrime,25
+2023,Ahmedabad,Illegal Possession,25
+2023,Chennai,Arson,25
+2023,Chennai,Cybercrime,25
+2023,Chennai,Sexual Assault,25
+2023,Kolkata,Sexual Assault,25
+2023,Pune,Sexual Assault,25
+2023,Pune,Shoplifting,25
+2023,Ahmedabad,Identity Theft,24
+2023,Chennai,Traffic Violation,24
+2023,Chennai,Vandalism,24
+2023,Kolkata,Assault,24
+2023,Lucknow,Traffic Violation,24
+2023,Pune,Burglary,24
+2023,Kolkata,Cybercrime,23
+2023,Kolkata,Identity Theft,23
+2023,Lucknow,Vandalism,23
+2023,Pune,Firearm Offense,23
+2023,Pune,Public Intoxication,23
+2023,Chennai,Firearm Offense,22
+2023,Kolkata,Arson,22
+2023,Kolkata,Vandalism,22
+2023,Lucknow,Public Intoxication,22
+2023,Pune,Traffic Violation,22
+2023,Ahmedabad,Burglary,21
+2023,Ahmedabad,Domestic Violence,21
+2023,Ahmedabad,Extortion,21
+2023,Kolkata,Firearm Offense,21
+2023,Pune,Cybercrime,21
+2023,Ahmedabad,Robbery,20
+2023,Bhopal,Kidnapping,20
+2023,Chennai,Counterfeiting,20
+2023,Jaipur,Shoplifting,20
+2023,Kolkata,Illegal Possession,20
+2023,Lucknow,Arson,20
+2023,Thane,Cybercrime,20
+2023,Jaipur,Cybercrime,19
+2023,Jaipur,Identity Theft,19
+2023,Kolkata,Public Intoxication,19
+2023,Kolkata,Vehicle - Stolen,19
+2023,Lucknow,Cybercrime,19
+2023,Lucknow,Shoplifting,19
+2023,Surat,Public Intoxication,19
+2023,Ahmedabad,Counterfeiting,18
+2023,Ahmedabad,Fraud,18
+2023,Ahmedabad,Sexual Assault,18
+2023,Ahmedabad,Vehicle - Stolen,18
+2023,Chennai,Domestic Violence,18
+2023,Jaipur,Assault,18
+2023,Jaipur,Counterfeiting,18
+2023,Jaipur,Extortion,18
+2023,Jaipur,Fraud,18
+2023,Lucknow,Firearm Offense,18
+2023,Lucknow,Homicide,18
+2023,Lucknow,Robbery,18
+2023,Lucknow,Sexual Assault,18
+2023,Nagpur,Arson,18
+2023,Pune,Arson,18
+2023,Pune,Fraud,18
+2023,Pune,Identity Theft,18
+2023,Pune,Kidnapping,18
+2023,Surat,Extortion,18
+2023,Ahmedabad,Traffic Violation,17
+2023,Chennai,Illegal Possession,17
+2023,Jaipur,Sexual Assault,17
+2023,Jaipur,Traffic Violation,17
+2023,Lucknow,Counterfeiting,17
+2023,Lucknow,Kidnapping,17
+2023,Surat,Cybercrime,17
+2023,Surat,Traffic Violation,17
+2023,Ahmedabad,Arson,16
+2023,Ahmedabad,Kidnapping,16
+2023,Kanpur,Arson,16
+2023,Kanpur,Illegal Possession,16
+2023,Kolkata,Homicide,16
+2023,Lucknow,Domestic Violence,16
+2023,Lucknow,Vehicle - Stolen,16
+2023,Nagpur,Domestic Violence,16
+2023,Nagpur,Traffic Violation,16
+2023,Pune,Assault,16
+2023,Visakhapatnam,Drug Offense,16
+2023,Ahmedabad,Drug Offense,15
+2023,Ahmedabad,Homicide,15
+2023,Jaipur,Vandalism,15
+2023,Lucknow,Burglary,15
+2023,Lucknow,Fraud,15
+2023,Ludhiana,Robbery,15
+2023,Nagpur,Burglary,15
+2023,Pune,Homicide,15
+2023,Surat,Burglary,15
+2023,Thane,Burglary,15
+2023,Jaipur,Domestic Violence,14
+2023,Jaipur,Firearm Offense,14
+2023,Kanpur,Drug Offense,14
+2023,Kanpur,Fraud,14
+2023,Kanpur,Vehicle - Stolen,14
+2023,Lucknow,Assault,14
+2023,Agra,Assault,13
+2023,Bhopal,Assault,13
+2023,Jaipur,Illegal Possession,13
+2023,Kanpur,Assault,13
+2023,Lucknow,Identity Theft,13
+2023,Ludhiana,Fraud,13
+2023,Nagpur,Assault,13
+2023,Patna,Vandalism,13
+2023,Surat,Arson,13
+2023,Surat,Counterfeiting,13
+2023,Surat,Drug Offense,13
+2023,Surat,Fraud,13
+2023,Visakhapatnam,Identity Theft,13
+2023,Visakhapatnam,Vandalism,13
+2023,Ghaziabad,Arson,12
+2023,Jaipur,Robbery,12
+2023,Kanpur,Burglary,12
+2023,Kanpur,Domestic Violence,12
+2023,Kanpur,Extortion,12
+2023,Nagpur,Counterfeiting,12
+2023,Nagpur,Drug Offense,12
+2023,Nagpur,Homicide,12
+2023,Nagpur,Identity Theft,12
+2023,Nagpur,Shoplifting,12
+2023,Nagpur,Vehicle - Stolen,12
+2023,Pune,Robbery,12
+2023,Surat,Domestic Violence,12
+2023,Surat,Illegal Possession,12
+2023,Surat,Sexual Assault,12
+2023,Thane,Drug Offense,12
+2023,Agra,Arson,11
+2023,Agra,Fraud,11
+2023,Ahmedabad,Public Intoxication,11
+2023,Ahmedabad,Shoplifting,11
+2023,Bhopal,Extortion,11
+2023,Ghaziabad,Burglary,11
+2023,Ghaziabad,Fraud,11
+2023,Indore,Vehicle - Stolen,11
+2023,Jaipur,Arson,11
+2023,Jaipur,Kidnapping,11
+2023,Kanpur,Counterfeiting,11
+2023,Kanpur,Public Intoxication,11
+2023,Kanpur,Robbery,11
+2023,Kanpur,Vandalism,11
+2023,Ludhiana,Burglary,11
+2023,Ludhiana,Homicide,11
+2023,Ludhiana,Sexual Assault,11
+2023,Ludhiana,Shoplifting,11
+2023,Nagpur,Cybercrime,11
+2023,Patna,Drug Offense,11
+2023,Surat,Assault,11
+2023,Surat,Identity Theft,11
+2023,Surat,Vandalism,11
+2023,Agra,Kidnapping,10
+2023,Agra,Vehicle - Stolen,10
+2023,Ahmedabad,Vandalism,10
+2023,Ghaziabad,Robbery,10
+2023,Ghaziabad,Traffic Violation,10
+2023,Indore,Extortion,10
+2023,Indore,Firearm Offense,10
+2023,Indore,Illegal Possession,10
+2023,Jaipur,Burglary,10
+2023,Jaipur,Drug Offense,10
+2023,Jaipur,Homicide,10
+2023,Jaipur,Vehicle - Stolen,10
+2023,Kanpur,Identity Theft,10
+2023,Kanpur,Kidnapping,10
+2023,Kanpur,Shoplifting,10
+2023,Kanpur,Traffic Violation,10
+2023,Lucknow,Drug Offense,10
+2023,Lucknow,Illegal Possession,10
+2023,Ludhiana,Assault,10
+2023,Ludhiana,Illegal Possession,10
+2023,Nagpur,Robbery,10
+2023,Surat,Shoplifting,10
+2023,Visakhapatnam,Firearm Offense,10
+2023,Agra,Cybercrime,9
+2023,Agra,Drug Offense,9
+2023,Agra,Firearm Offense,9
+2023,Bhopal,Arson,9
+2023,Bhopal,Homicide,9
+2023,Bhopal,Public Intoxication,9
+2023,Bhopal,Vehicle - Stolen,9
+2023,Ghaziabad,Domestic Violence,9
+2023,Ghaziabad,Drug Offense,9
+2023,Ghaziabad,Illegal Possession,9
+2023,Ghaziabad,Public Intoxication,9
+2023,Ghaziabad,Sexual Assault,9
+2023,Indore,Robbery,9
+2023,Kanpur,Firearm Offense,9
+2023,Kanpur,Sexual Assault,9
+2023,Lucknow,Extortion,9
+2023,Ludhiana,Arson,9
+2023,Ludhiana,Vandalism,9
+2023,Meerut,Domestic Violence,9
+2023,Nagpur,Extortion,9
+2023,Nagpur,Fraud,9
+2023,Nagpur,Illegal Possession,9
+2023,Patna,Assault,9
+2023,Patna,Public Intoxication,9
+2023,Surat,Homicide,9
+2023,Surat,Vehicle - Stolen,9
+2023,Thane,Vehicle - Stolen,9
+2023,Visakhapatnam,Domestic Violence,9
+2023,Agra,Burglary,8
+2023,Agra,Domestic Violence,8
+2023,Agra,Robbery,8
+2023,Bhopal,Cybercrime,8
+2023,Bhopal,Domestic Violence,8
+2023,Bhopal,Fraud,8
+2023,Bhopal,Identity Theft,8
+2023,Indore,Counterfeiting,8
+2023,Ludhiana,Counterfeiting,8
+2023,Ludhiana,Extortion,8
+2023,Meerut,Public Intoxication,8
+2023,Nagpur,Firearm Offense,8
+2023,Nagpur,Kidnapping,8
+2023,Nagpur,Sexual Assault,8
+2023,Nashik,Cybercrime,8
+2023,Patna,Cybercrime,8
+2023,Patna,Sexual Assault,8
+2023,Surat,Firearm Offense,8
+2023,Thane,Identity Theft,8
+2023,Vasai,Identity Theft,8
+2023,Visakhapatnam,Extortion,8
+2023,Agra,Counterfeiting,7
+2023,Agra,Public Intoxication,7
+2023,Agra,Sexual Assault,7
+2023,Agra,Vandalism,7
+2023,Bhopal,Drug Offense,7
+2023,Bhopal,Firearm Offense,7
+2023,Bhopal,Sexual Assault,7
+2023,Bhopal,Vandalism,7
+2023,Faridabad,Identity Theft,7
+2023,Faridabad,Kidnapping,7
+2023,Ghaziabad,Assault,7
+2023,Ghaziabad,Cybercrime,7
+2023,Ghaziabad,Extortion,7
+2023,Ghaziabad,Identity Theft,7
+2023,Ghaziabad,Kidnapping,7
+2023,Indore,Fraud,7
+2023,Indore,Sexual Assault,7
+2023,Indore,Shoplifting,7
+2023,Kalyan,Shoplifting,7
+2023,Ludhiana,Drug Offense,7
+2023,Ludhiana,Traffic Violation,7
+2023,Ludhiana,Vehicle - Stolen,7
+2023,Nagpur,Public Intoxication,7
+2023,Nagpur,Vandalism,7
+2023,Nashik,Vehicle - Stolen,7
+2023,Patna,Burglary,7
+2023,Patna,Domestic Violence,7
+2023,Rajkot,Kidnapping,7
+2023,Rajkot,Vandalism,7
+2023,Srinagar,Public Intoxication,7
+2023,Surat,Robbery,7
+2023,Thane,Counterfeiting,7
+2023,Thane,Firearm Offense,7
+2023,Thane,Shoplifting,7
+2023,Varanasi,Firearm Offense,7
+2023,Vasai,Counterfeiting,7
+2023,Vasai,Drug Offense,7
+2023,Vasai,Vehicle - Stolen,7
+2023,Visakhapatnam,Arson,7
+2023,Visakhapatnam,Fraud,7
+2023,Visakhapatnam,Vehicle - Stolen,7
+2023,Agra,Homicide,6
+2023,Agra,Identity Theft,6
+2023,Faridabad,Assault,6
+2023,Faridabad,Traffic Violation,6
+2023,Ghaziabad,Homicide,6
+2023,Ghaziabad,Shoplifting,6
+2023,Indore,Assault,6
+2023,Indore,Drug Offense,6
+2023,Indore,Homicide,6
+2023,Indore,Identity Theft,6
+2023,Indore,Kidnapping,6
+2023,Kanpur,Cybercrime,6
+2023,Kanpur,Homicide,6
+2023,Ludhiana,Public Intoxication,6
+2023,Meerut,Assault,6
+2023,Meerut,Homicide,6
+2023,Meerut,Vehicle - Stolen,6
+2023,Nashik,Assault,6
+2023,Nashik,Sexual Assault,6
+2023,Patna,Extortion,6
+2023,Patna,Fraud,6
+2023,Patna,Identity Theft,6
+2023,Patna,Kidnapping,6
+2023,Patna,Robbery,6
+2023,Patna,Vehicle - Stolen,6
+2023,Srinagar,Assault,6
+2023,Srinagar,Burglary,6
+2023,Srinagar,Drug Offense,6
+2023,Srinagar,Vehicle - Stolen,6
+2023,Thane,Assault,6
+2023,Thane,Extortion,6
+2023,Thane,Homicide,6
+2023,Thane,Kidnapping,6
+2023,Thane,Public Intoxication,6
+2023,Thane,Robbery,6
+2023,Thane,Traffic Violation,6
+2023,Thane,Vandalism,6
+2023,Varanasi,Assault,6
+2023,Visakhapatnam,Assault,6
+2023,Visakhapatnam,Illegal Possession,6
+2023,Visakhapatnam,Kidnapping,6
+2023,Visakhapatnam,Public Intoxication,6
+2023,Agra,Illegal Possession,5
+2023,Agra,Traffic Violation,5
+2023,Bhopal,Counterfeiting,5
+2023,Bhopal,Shoplifting,5
+2023,Bhopal,Traffic Violation,5
+2023,Faridabad,Domestic Violence,5
+2023,Faridabad,Extortion,5
+2023,Faridabad,Public Intoxication,5
+2023,Ghaziabad,Counterfeiting,5
+2023,Ghaziabad,Vandalism,5
+2023,Ghaziabad,Vehicle - Stolen,5
+2023,Indore,Burglary,5
+2023,Indore,Traffic Violation,5
+2023,Jaipur,Public Intoxication,5
+2023,Kalyan,Drug Offense,5
+2023,Kalyan,Vehicle - Stolen,5
+2023,Ludhiana,Firearm Offense,5
+2023,Ludhiana,Identity Theft,5
+2023,Ludhiana,Kidnapping,5
+2023,Meerut,Arson,5
+2023,Meerut,Extortion,5
+2023,Meerut,Traffic Violation,5
+2023,Nashik,Extortion,5
+2023,Nashik,Fraud,5
+2023,Nashik,Robbery,5
+2023,Patna,Illegal Possession,5
+2023,Patna,Shoplifting,5
+2023,Rajkot,Extortion,5
+2023,Rajkot,Firearm Offense,5
+2023,Rajkot,Traffic Violation,5
+2023,Srinagar,Arson,5
+2023,Srinagar,Firearm Offense,5
+2023,Srinagar,Identity Theft,5
+2023,Srinagar,Robbery,5
+2023,Thane,Arson,5
+2023,Thane,Illegal Possession,5
+2023,Varanasi,Identity Theft,5
+2023,Varanasi,Illegal Possession,5
+2023,Varanasi,Public Intoxication,5
+2023,Vasai,Assault,5
+2023,Vasai,Domestic Violence,5
+2023,Vasai,Extortion,5
+2023,Vasai,Homicide,5
+2023,Vasai,Robbery,5
+2023,Visakhapatnam,Burglary,5
+2023,Visakhapatnam,Homicide,5
+2023,Visakhapatnam,Sexual Assault,5
+2023,Bhopal,Burglary,4
+2023,Bhopal,Illegal Possession,4
+2023,Bhopal,Robbery,4
+2023,Faridabad,Drug Offense,4
+2023,Faridabad,Robbery,4
+2023,Faridabad,Vandalism,4
+2023,Ghaziabad,Firearm Offense,4
+2023,Indore,Vandalism,4
+2023,Kalyan,Assault,4
+2023,Kalyan,Burglary,4
+2023,Kalyan,Counterfeiting,4
+2023,Kalyan,Cybercrime,4
+2023,Kalyan,Extortion,4
+2023,Kalyan,Fraud,4
+2023,Kalyan,Robbery,4
+2023,Kalyan,Traffic Violation,4
+2023,Ludhiana,Cybercrime,4
+2023,Ludhiana,Domestic Violence,4
+2023,Meerut,Burglary,4
+2023,Meerut,Cybercrime,4
+2023,Meerut,Firearm Offense,4
+2023,Meerut,Fraud,4
+2023,Meerut,Illegal Possession,4
+2023,Meerut,Kidnapping,4
+2023,Meerut,Sexual Assault,4
+2023,Nashik,Drug Offense,4
+2023,Nashik,Firearm Offense,4
+2023,Nashik,Homicide,4
+2023,Patna,Counterfeiting,4
+2023,Patna,Firearm Offense,4
+2023,Patna,Traffic Violation,4
+2023,Rajkot,Assault,4
+2023,Rajkot,Domestic Violence,4
+2023,Rajkot,Fraud,4
+2023,Rajkot,Homicide,4
+2023,Rajkot,Robbery,4
+2023,Rajkot,Vehicle - Stolen,4
+2023,Srinagar,Extortion,4
+2023,Srinagar,Shoplifting,4
+2023,Surat,Kidnapping,4
+2023,Thane,Domestic Violence,4
+2023,Thane,Sexual Assault,4
+2023,Varanasi,Burglary,4
+2023,Varanasi,Drug Offense,4
+2023,Vasai,Firearm Offense,4
+2023,Vasai,Illegal Possession,4
+2023,Vasai,Public Intoxication,4
+2023,Visakhapatnam,Counterfeiting,4
+2023,Visakhapatnam,Cybercrime,4
+2023,Visakhapatnam,Traffic Violation,4
+2023,Agra,Extortion,3
+2023,Agra,Shoplifting,3
+2023,Faridabad,Arson,3
+2023,Faridabad,Homicide,3
+2023,Faridabad,Illegal Possession,3
+2023,Faridabad,Sexual Assault,3
+2023,Faridabad,Shoplifting,3
+2023,Indore,Arson,3
+2023,Indore,Cybercrime,3
+2023,Indore,Domestic Violence,3
+2023,Indore,Public Intoxication,3
+2023,Kalyan,Firearm Offense,3
+2023,Kalyan,Illegal Possession,3
+2023,Kalyan,Kidnapping,3
+2023,Kalyan,Sexual Assault,3
+2023,Kalyan,Vandalism,3
+2023,Meerut,Robbery,3
+2023,Nashik,Arson,3
+2023,Nashik,Burglary,3
+2023,Nashik,Kidnapping,3
+2023,Nashik,Traffic Violation,3
+2023,Nashik,Vandalism,3
+2023,Rajkot,Arson,3
+2023,Rajkot,Burglary,3
+2023,Rajkot,Cybercrime,3
+2023,Rajkot,Public Intoxication,3
+2023,Srinagar,Cybercrime,3
+2023,Srinagar,Domestic Violence,3
+2023,Srinagar,Kidnapping,3
+2023,Thane,Fraud,3
+2023,Varanasi,Counterfeiting,3
+2023,Varanasi,Domestic Violence,3
+2023,Varanasi,Kidnapping,3
+2023,Varanasi,Vandalism,3
+2023,Vasai,Arson,3
+2023,Vasai,Fraud,3
+2023,Vasai,Kidnapping,3
+2023,Vasai,Sexual Assault,3
+2023,Visakhapatnam,Robbery,3
+2023,Visakhapatnam,Shoplifting,3
+2023,Faridabad,Burglary,2
+2023,Faridabad,Counterfeiting,2
+2023,Faridabad,Cybercrime,2
+2023,Faridabad,Firearm Offense,2
+2023,Faridabad,Fraud,2
+2023,Kalyan,Arson,2
+2023,Kalyan,Homicide,2
+2023,Kalyan,Identity Theft,2
+2023,Kalyan,Public Intoxication,2
+2023,Meerut,Counterfeiting,2
+2023,Meerut,Drug Offense,2
+2023,Nashik,Domestic Violence,2
+2023,Nashik,Identity Theft,2
+2023,Nashik,Illegal Possession,2
+2023,Nashik,Public Intoxication,2
+2023,Nashik,Shoplifting,2
+2023,Patna,Homicide,2
+2023,Rajkot,Counterfeiting,2
+2023,Rajkot,Identity Theft,2
+2023,Rajkot,Sexual Assault,2
+2023,Rajkot,Shoplifting,2
+2023,Srinagar,Fraud,2
+2023,Srinagar,Homicide,2
+2023,Srinagar,Sexual Assault,2
+2023,Srinagar,Traffic Violation,2
+2023,Varanasi,Arson,2
+2023,Varanasi,Homicide,2
+2023,Varanasi,Robbery,2
+2023,Varanasi,Sexual Assault,2
+2023,Varanasi,Shoplifting,2
+2023,Varanasi,Vehicle - Stolen,2
+2023,Vasai,Burglary,2
+2023,Vasai,Shoplifting,2
+2023,Vasai,Traffic Violation,2
+2023,Vasai,Vandalism,2
+2023,Faridabad,Vehicle - Stolen,1
+2023,Meerut,Identity Theft,1
+2023,Meerut,Shoplifting,1
+2023,Meerut,Vandalism,1
+2023,Rajkot,Drug Offense,1
+2023,Rajkot,Illegal Possession,1
+2023,Srinagar,Counterfeiting,1
+2023,Srinagar,Vandalism,1
+2023,Varanasi,Cybercrime,1
+2023,Varanasi,Extortion,1
+2023,Varanasi,Fraud,1
+2023,Varanasi,Traffic Violation,1
+2024,Delhi,Homicide,50
+2024,Delhi,Counterfeiting,42
+2024,Delhi,Fraud,42
+2024,Delhi,Firearm Offense,39
+2024,Delhi,Illegal Possession,38
+2024,Delhi,Robbery,38
+2024,Delhi,Sexual Assault,38
+2024,Delhi,Identity Theft,37
+2024,Delhi,Public Intoxication,37
+2024,Mumbai,Arson,37
+2024,Delhi,Burglary,36
+2024,Delhi,Kidnapping,36
+2024,Delhi,Vehicle - Stolen,36
+2024,Mumbai,Fraud,36
+2024,Delhi,Domestic Violence,35
+2024,Delhi,Extortion,35
+2024,Delhi,Shoplifting,34
+2024,Mumbai,Traffic Violation,32
+2024,Bangalore,Extortion,31
+2024,Bangalore,Traffic Violation,31
+2024,Mumbai,Sexual Assault,31
+2024,Mumbai,Burglary,30
+2024,Mumbai,Illegal Possession,29
+2024,Mumbai,Vandalism,29
+2024,Bangalore,Shoplifting,28
+2024,Delhi,Cybercrime,28
+2024,Mumbai,Drug Offense,28
+2024,Mumbai,Public Intoxication,28
+2024,Bangalore,Counterfeiting,27
+2024,Bangalore,Homicide,27
+2024,Delhi,Traffic Violation,27
+2024,Mumbai,Cybercrime,27
+2024,Bangalore,Identity Theft,25
+2024,Bangalore,Illegal Possession,25
+2024,Delhi,Vandalism,25
+2024,Mumbai,Assault,25
+2024,Mumbai,Firearm Offense,25
+2024,Pune,Burglary,25
+2024,Bangalore,Robbery,24
+2024,Mumbai,Extortion,24
+2024,Bangalore,Kidnapping,23
+2024,Delhi,Arson,23
+2024,Delhi,Drug Offense,23
+2024,Mumbai,Counterfeiting,23
+2024,Mumbai,Domestic Violence,23
+2024,Mumbai,Homicide,23
+2024,Bangalore,Drug Offense,22
+2024,Bangalore,Firearm Offense,22
+2024,Bangalore,Sexual Assault,22
+2024,Delhi,Assault,22
+2024,Pune,Shoplifting,22
+2024,Bangalore,Vandalism,21
+2024,Hyderabad,Drug Offense,21
+2024,Kolkata,Illegal Possession,21
+2024,Kolkata,Traffic Violation,21
+2024,Mumbai,Robbery,21
+2024,Bangalore,Burglary,20
+2024,Chennai,Homicide,20
+2024,Hyderabad,Public Intoxication,20
+2024,Hyderabad,Vehicle - Stolen,20
+2024,Kolkata,Firearm Offense,20
+2024,Mumbai,Kidnapping,20
+2024,Pune,Assault,20
+2024,Pune,Counterfeiting,20
+2024,Ahmedabad,Domestic Violence,19
+2024,Bangalore,Assault,19
+2024,Chennai,Illegal Possession,19
+2024,Kolkata,Fraud,19
+2024,Kolkata,Sexual Assault,19
+2024,Kolkata,Vandalism,19
+2024,Mumbai,Vehicle - Stolen,19
+2024,Pune,Fraud,19
+2024,Pune,Vandalism,19
+2024,Hyderabad,Assault,18
+2024,Hyderabad,Cybercrime,18
+2024,Hyderabad,Robbery,18
+2024,Kolkata,Domestic Violence,18
+2024,Kolkata,Public Intoxication,18
+2024,Kolkata,Robbery,18
+2024,Mumbai,Shoplifting,18
+2024,Pune,Firearm Offense,18
+2024,Ahmedabad,Burglary,17
+2024,Bangalore,Cybercrime,17
+2024,Chennai,Firearm Offense,17
+2024,Chennai,Robbery,17
+2024,Kolkata,Kidnapping,17
+2024,Pune,Vehicle - Stolen,17
+2024,Bangalore,Domestic Violence,16
+2024,Bangalore,Public Intoxication,16
+2024,Chennai,Cybercrime,16
+2024,Chennai,Sexual Assault,16
+2024,Hyderabad,Burglary,16
+2024,Hyderabad,Counterfeiting,16
+2024,Hyderabad,Kidnapping,16
+2024,Hyderabad,Traffic Violation,16
+2024,Kolkata,Assault,16
+2024,Kolkata,Counterfeiting,16
+2024,Kolkata,Cybercrime,16
+2024,Kolkata,Homicide,16
+2024,Mumbai,Identity Theft,16
+2024,Pune,Domestic Violence,16
+2024,Chennai,Arson,15
+2024,Chennai,Extortion,15
+2024,Chennai,Vehicle - Stolen,15
+2024,Hyderabad,Firearm Offense,15
+2024,Hyderabad,Homicide,15
+2024,Kolkata,Identity Theft,15
+2024,Ahmedabad,Arson,14
+2024,Ahmedabad,Robbery,14
+2024,Chennai,Burglary,14
+2024,Chennai,Domestic Violence,14
+2024,Chennai,Traffic Violation,14
+2024,Hyderabad,Illegal Possession,14
+2024,Hyderabad,Sexual Assault,14
+2024,Jaipur,Counterfeiting,14
+2024,Kolkata,Burglary,14
+2024,Pune,Kidnapping,14
+2024,Pune,Traffic Violation,14
+2024,Bangalore,Arson,13
+2024,Bangalore,Vehicle - Stolen,13
+2024,Chennai,Kidnapping,13
+2024,Hyderabad,Domestic Violence,13
+2024,Hyderabad,Extortion,13
+2024,Hyderabad,Fraud,13
+2024,Hyderabad,Identity Theft,13
+2024,Hyderabad,Vandalism,13
+2024,Jaipur,Cybercrime,13
+2024,Jaipur,Public Intoxication,13
+2024,Lucknow,Sexual Assault,13
+2024,Pune,Cybercrime,13
+2024,Pune,Homicide,13
+2024,Pune,Identity Theft,13
+2024,Surat,Traffic Violation,13
+2024,Ahmedabad,Fraud,12
+2024,Ahmedabad,Illegal Possession,12
+2024,Chennai,Assault,12
+2024,Chennai,Identity Theft,12
+2024,Jaipur,Burglary,12
+2024,Kolkata,Extortion,12
+2024,Kolkata,Shoplifting,12
+2024,Kolkata,Vehicle - Stolen,12
+2024,Lucknow,Extortion,12
+2024,Lucknow,Public Intoxication,12
+2024,Pune,Arson,12
+2024,Ahmedabad,Assault,11
+2024,Ahmedabad,Cybercrime,11
+2024,Ahmedabad,Traffic Violation,11
+2024,Ahmedabad,Vehicle - Stolen,11
+2024,Chennai,Fraud,11
+2024,Chennai,Public Intoxication,11
+2024,Hyderabad,Arson,11
+2024,Hyderabad,Shoplifting,11
+2024,Jaipur,Extortion,11
+2024,Pune,Extortion,11
+2024,Surat,Assault,11
+2024,Ahmedabad,Firearm Offense,10
+2024,Bangalore,Fraud,10
+2024,Chennai,Shoplifting,10
+2024,Chennai,Vandalism,10
+2024,Jaipur,Arson,10
+2024,Jaipur,Drug Offense,10
+2024,Jaipur,Fraud,10
+2024,Jaipur,Identity Theft,10
+2024,Kanpur,Arson,10
+2024,Kanpur,Illegal Possession,10
+2024,Kanpur,Vehicle - Stolen,10
+2024,Lucknow,Counterfeiting,10
+2024,Lucknow,Firearm Offense,10
+2024,Lucknow,Robbery,10
+2024,Lucknow,Vehicle - Stolen,10
+2024,Patna,Shoplifting,10
+2024,Pune,Drug Offense,10
+2024,Surat,Homicide,10
+2024,Ahmedabad,Counterfeiting,9
+2024,Ahmedabad,Extortion,9
+2024,Ahmedabad,Homicide,9
+2024,Ahmedabad,Identity Theft,9
+2024,Ahmedabad,Shoplifting,9
+2024,Indore,Kidnapping,9
+2024,Jaipur,Domestic Violence,9
+2024,Jaipur,Vehicle - Stolen,9
+2024,Kanpur,Counterfeiting,9
+2024,Kolkata,Arson,9
+2024,Lucknow,Domestic Violence,9
+2024,Lucknow,Drug Offense,9
+2024,Lucknow,Illegal Possession,9
+2024,Ludhiana,Vehicle - Stolen,9
+2024,Nagpur,Arson,9
+2024,Patna,Domestic Violence,9
+2024,Surat,Counterfeiting,9
+2024,Agra,Fraud,8
+2024,Ahmedabad,Drug Offense,8
+2024,Chennai,Counterfeiting,8
+2024,Chennai,Drug Offense,8
+2024,Jaipur,Firearm Offense,8
+2024,Jaipur,Kidnapping,8
+2024,Jaipur,Robbery,8
+2024,Jaipur,Sexual Assault,8
+2024,Jaipur,Vandalism,8
+2024,Kanpur,Fraud,8
+2024,Kanpur,Kidnapping,8
+2024,Kanpur,Vandalism,8
+2024,Kolkata,Drug Offense,8
+2024,Lucknow,Vandalism,8
+2024,Ludhiana,Kidnapping,8
+2024,Nagpur,Cybercrime,8
+2024,Nagpur,Firearm Offense,8
+2024,Nagpur,Public Intoxication,8
+2024,Patna,Sexual Assault,8
+2024,Pune,Illegal Possession,8
+2024,Surat,Kidnapping,8
+2024,Surat,Shoplifting,8
+2024,Surat,Vandalism,8
+2024,Thane,Assault,8
+2024,Visakhapatnam,Homicide,8
+2024,Visakhapatnam,Sexual Assault,8
+2024,Visakhapatnam,Shoplifting,8
+2024,Agra,Counterfeiting,7
+2024,Agra,Cybercrime,7
+2024,Agra,Extortion,7
+2024,Agra,Kidnapping,7
+2024,Ahmedabad,Public Intoxication,7
+2024,Bhopal,Arson,7
+2024,Bhopal,Assault,7
+2024,Bhopal,Cybercrime,7
+2024,Bhopal,Homicide,7
+2024,Bhopal,Public Intoxication,7
+2024,Bhopal,Shoplifting,7
+2024,Ghaziabad,Drug Offense,7
+2024,Indore,Extortion,7
+2024,Indore,Robbery,7
+2024,Jaipur,Assault,7
+2024,Kanpur,Assault,7
+2024,Kanpur,Burglary,7
+2024,Kanpur,Cybercrime,7
+2024,Kanpur,Homicide,7
+2024,Kanpur,Identity Theft,7
+2024,Kanpur,Public Intoxication,7
+2024,Lucknow,Arson,7
+2024,Lucknow,Cybercrime,7
+2024,Lucknow,Identity Theft,7
+2024,Lucknow,Traffic Violation,7
+2024,Ludhiana,Assault,7
+2024,Ludhiana,Burglary,7
+2024,Ludhiana,Sexual Assault,7
+2024,Nagpur,Counterfeiting,7
+2024,Nagpur,Domestic Violence,7
+2024,Nagpur,Extortion,7
+2024,Nagpur,Robbery,7
+2024,Nagpur,Vandalism,7
+2024,Nagpur,Vehicle - Stolen,7
+2024,Patna,Burglary,7
+2024,Patna,Robbery,7
+2024,Pune,Public Intoxication,7
+2024,Pune,Robbery,7
+2024,Pune,Sexual Assault,7
+2024,Surat,Cybercrime,7
+2024,Surat,Drug Offense,7
+2024,Surat,Extortion,7
+2024,Surat,Public Intoxication,7
+2024,Surat,Sexual Assault,7
+2024,Thane,Sexual Assault,7
+2024,Visakhapatnam,Public Intoxication,7
+2024,Visakhapatnam,Traffic Violation,7
+2024,Agra,Assault,6
+2024,Agra,Identity Theft,6
+2024,Agra,Illegal Possession,6
+2024,Ahmedabad,Vandalism,6
+2024,Bhopal,Counterfeiting,6
+2024,Ghaziabad,Public Intoxication,6
+2024,Ghaziabad,Robbery,6
+2024,Ghaziabad,Vandalism,6
+2024,Indore,Drug Offense,6
+2024,Indore,Firearm Offense,6
+2024,Indore,Vandalism,6
+2024,Jaipur,Illegal Possession,6
+2024,Jaipur,Traffic Violation,6
+2024,Kanpur,Extortion,6
+2024,Lucknow,Homicide,6
+2024,Lucknow,Shoplifting,6
+2024,Ludhiana,Arson,6
+2024,Meerut,Identity Theft,6
+2024,Nagpur,Shoplifting,6
+2024,Nagpur,Traffic Violation,6
+2024,Nashik,Illegal Possession,6
+2024,Patna,Firearm Offense,6
+2024,Patna,Fraud,6
+2024,Patna,Identity Theft,6
+2024,Patna,Illegal Possession,6
+2024,Patna,Public Intoxication,6
+2024,Srinagar,Fraud,6
+2024,Surat,Burglary,6
+2024,Surat,Fraud,6
+2024,Surat,Illegal Possession,6
+2024,Thane,Burglary,6
+2024,Thane,Vandalism,6
+2024,Visakhapatnam,Burglary,6
+2024,Visakhapatnam,Cybercrime,6
+2024,Visakhapatnam,Fraud,6
+2024,Visakhapatnam,Robbery,6
+2024,Agra,Burglary,5
+2024,Agra,Firearm Offense,5
+2024,Agra,Public Intoxication,5
+2024,Agra,Robbery,5
+2024,Agra,Vandalism,5
+2024,Ahmedabad,Sexual Assault,5
+2024,Bhopal,Burglary,5
+2024,Bhopal,Fraud,5
+2024,Bhopal,Traffic Violation,5
+2024,Faridabad,Arson,5
+2024,Ghaziabad,Cybercrime,5
+2024,Ghaziabad,Sexual Assault,5
+2024,Ghaziabad,Traffic Violation,5
+2024,Indore,Traffic Violation,5
+2024,Indore,Vehicle - Stolen,5
+2024,Kalyan,Arson,5
+2024,Kanpur,Firearm Offense,5
+2024,Kanpur,Sexual Assault,5
+2024,Kanpur,Shoplifting,5
+2024,Kanpur,Traffic Violation,5
+2024,Lucknow,Burglary,5
+2024,Lucknow,Fraud,5
+2024,Ludhiana,Counterfeiting,5
+2024,Ludhiana,Domestic Violence,5
+2024,Ludhiana,Homicide,5
+2024,Ludhiana,Illegal Possession,5
+2024,Ludhiana,Vandalism,5
+2024,Meerut,Counterfeiting,5
+2024,Meerut,Drug Offense,5
+2024,Meerut,Kidnapping,5
+2024,Meerut,Public Intoxication,5
+2024,Nagpur,Assault,5
+2024,Nagpur,Burglary,5
+2024,Nagpur,Homicide,5
+2024,Nagpur,Kidnapping,5
+2024,Nagpur,Sexual Assault,5
+2024,Patna,Cybercrime,5
+2024,Rajkot,Firearm Offense,5
+2024,Rajkot,Public Intoxication,5
+2024,Rajkot,Traffic Violation,5
+2024,Srinagar,Arson,5
+2024,Srinagar,Traffic Violation,5
+2024,Surat,Domestic Violence,5
+2024,Surat,Firearm Offense,5
+2024,Thane,Counterfeiting,5
+2024,Thane,Homicide,5
+2024,Thane,Shoplifting,5
+2024,Thane,Traffic Violation,5
+2024,Visakhapatnam,Drug Offense,5
+2024,Visakhapatnam,Extortion,5
+2024,Visakhapatnam,Firearm Offense,5
+2024,Visakhapatnam,Identity Theft,5
+2024,Visakhapatnam,Illegal Possession,5
+2024,Agra,Arson,4
+2024,Agra,Domestic Violence,4
+2024,Agra,Shoplifting,4
+2024,Ahmedabad,Kidnapping,4
+2024,Bhopal,Drug Offense,4
+2024,Bhopal,Firearm Offense,4
+2024,Bhopal,Identity Theft,4
+2024,Bhopal,Kidnapping,4
+2024,Bhopal,Sexual Assault,4
+2024,Faridabad,Assault,4
+2024,Faridabad,Identity Theft,4
+2024,Faridabad,Illegal Possession,4
+2024,Faridabad,Robbery,4
+2024,Faridabad,Traffic Violation,4
+2024,Faridabad,Vehicle - Stolen,4
+2024,Ghaziabad,Burglary,4
+2024,Ghaziabad,Counterfeiting,4
+2024,Ghaziabad,Homicide,4
+2024,Ghaziabad,Identity Theft,4
+2024,Ghaziabad,Illegal Possession,4
+2024,Ghaziabad,Kidnapping,4
+2024,Indore,Arson,4
+2024,Indore,Assault,4
+2024,Indore,Domestic Violence,4
+2024,Indore,Identity Theft,4
+2024,Indore,Sexual Assault,4
+2024,Indore,Shoplifting,4
+2024,Jaipur,Homicide,4
+2024,Kalyan,Extortion,4
+2024,Kalyan,Traffic Violation,4
+2024,Lucknow,Assault,4
+2024,Ludhiana,Drug Offense,4
+2024,Ludhiana,Extortion,4
+2024,Ludhiana,Fraud,4
+2024,Ludhiana,Identity Theft,4
+2024,Ludhiana,Traffic Violation,4
+2024,Meerut,Arson,4
+2024,Meerut,Robbery,4
+2024,Meerut,Vehicle - Stolen,4
+2024,Nagpur,Identity Theft,4
+2024,Nagpur,Illegal Possession,4
+2024,Nashik,Arson,4
+2024,Nashik,Burglary,4
+2024,Nashik,Cybercrime,4
+2024,Patna,Arson,4
+2024,Patna,Counterfeiting,4
+2024,Patna,Kidnapping,4
+2024,Patna,Vandalism,4
+2024,Patna,Vehicle - Stolen,4
+2024,Srinagar,Burglary,4
+2024,Surat,Arson,4
+2024,Surat,Identity Theft,4
+2024,Surat,Robbery,4
+2024,Thane,Domestic Violence,4
+2024,Thane,Firearm Offense,4
+2024,Thane,Fraud,4
+2024,Thane,Public Intoxication,4
+2024,Thane,Vehicle - Stolen,4
+2024,Varanasi,Arson,4
+2024,Varanasi,Cybercrime,4
+2024,Varanasi,Kidnapping,4
+2024,Vasai,Kidnapping,4
+2024,Visakhapatnam,Assault,4
+2024,Visakhapatnam,Domestic Violence,4
+2024,Visakhapatnam,Kidnapping,4
+2024,Agra,Traffic Violation,3
+2024,Agra,Vehicle - Stolen,3
+2024,Bhopal,Robbery,3
+2024,Bhopal,Vehicle - Stolen,3
+2024,Faridabad,Homicide,3
+2024,Faridabad,Shoplifting,3
+2024,Ghaziabad,Arson,3
+2024,Ghaziabad,Domestic Violence,3
+2024,Ghaziabad,Shoplifting,3
+2024,Ghaziabad,Vehicle - Stolen,3
+2024,Indore,Cybercrime,3
+2024,Indore,Public Intoxication,3
+2024,Jaipur,Shoplifting,3
+2024,Kalyan,Counterfeiting,3
+2024,Kalyan,Cybercrime,3
+2024,Kalyan,Public Intoxication,3
+2024,Kalyan,Sexual Assault,3
+2024,Kanpur,Domestic Violence,3
+2024,Kanpur,Drug Offense,3
+2024,Kanpur,Robbery,3
+2024,Lucknow,Kidnapping,3
+2024,Ludhiana,Shoplifting,3
+2024,Meerut,Firearm Offense,3
+2024,Nagpur,Fraud,3
+2024,Nashik,Counterfeiting,3
+2024,Nashik,Firearm Offense,3
+2024,Nashik,Homicide,3
+2024,Nashik,Public Intoxication,3
+2024,Patna,Assault,3
+2024,Patna,Drug Offense,3
+2024,Patna,Extortion,3
+2024,Patna,Traffic Violation,3
+2024,Rajkot,Drug Offense,3
+2024,Rajkot,Fraud,3
+2024,Rajkot,Identity Theft,3
+2024,Rajkot,Sexual Assault,3
+2024,Rajkot,Vehicle - Stolen,3
+2024,Surat,Vehicle - Stolen,3
+2024,Thane,Cybercrime,3
+2024,Thane,Identity Theft,3
+2024,Thane,Illegal Possession,3
+2024,Thane,Kidnapping,3
+2024,Thane,Robbery,3
+2024,Varanasi,Counterfeiting,3
+2024,Varanasi,Drug Offense,3
+2024,Varanasi,Extortion,3
+2024,Varanasi,Robbery,3
+2024,Varanasi,Shoplifting,3
+2024,Varanasi,Traffic Violation,3
+2024,Vasai,Arson,3
+2024,Vasai,Assault,3
+2024,Vasai,Domestic Violence,3
+2024,Vasai,Sexual Assault,3
+2024,Visakhapatnam,Arson,3
+2024,Visakhapatnam,Counterfeiting,3
+2024,Visakhapatnam,Vandalism,3
+2024,Agra,Drug Offense,2
+2024,Agra,Homicide,2
+2024,Agra,Sexual Assault,2
+2024,Bhopal,Extortion,2
+2024,Bhopal,Illegal Possession,2
+2024,Bhopal,Vandalism,2
+2024,Faridabad,Counterfeiting,2
+2024,Faridabad,Drug Offense,2
+2024,Faridabad,Extortion,2
+2024,Faridabad,Kidnapping,2
+2024,Faridabad,Sexual Assault,2
+2024,Faridabad,Vandalism,2
+2024,Ghaziabad,Assault,2
+2024,Ghaziabad,Firearm Offense,2
+2024,Ghaziabad,Fraud,2
+2024,Indore,Burglary,2
+2024,Indore,Counterfeiting,2
+2024,Indore,Fraud,2
+2024,Indore,Homicide,2
+2024,Indore,Illegal Possession,2
+2024,Kalyan,Assault,2
+2024,Kalyan,Burglary,2
+2024,Kalyan,Firearm Offense,2
+2024,Kalyan,Identity Theft,2
+2024,Kalyan,Illegal Possession,2
+2024,Ludhiana,Robbery,2
+2024,Meerut,Assault,2
+2024,Meerut,Burglary,2
+2024,Meerut,Domestic Violence,2
+2024,Meerut,Fraud,2
+2024,Meerut,Shoplifting,2
+2024,Meerut,Traffic Violation,2
+2024,Meerut,Vandalism,2
+2024,Nagpur,Drug Offense,2
+2024,Nashik,Assault,2
+2024,Nashik,Extortion,2
+2024,Nashik,Fraud,2
+2024,Nashik,Robbery,2
+2024,Nashik,Sexual Assault,2
+2024,Nashik,Vehicle - Stolen,2
+2024,Rajkot,Assault,2
+2024,Rajkot,Burglary,2
+2024,Rajkot,Illegal Possession,2
+2024,Rajkot,Kidnapping,2
+2024,Rajkot,Shoplifting,2
+2024,Rajkot,Vandalism,2
+2024,Srinagar,Counterfeiting,2
+2024,Srinagar,Drug Offense,2
+2024,Srinagar,Firearm Offense,2
+2024,Srinagar,Identity Theft,2
+2024,Srinagar,Kidnapping,2
+2024,Srinagar,Public Intoxication,2
+2024,Srinagar,Robbery,2
+2024,Srinagar,Sexual Assault,2
+2024,Srinagar,Shoplifting,2
+2024,Srinagar,Vandalism,2
+2024,Thane,Drug Offense,2
+2024,Thane,Extortion,2
+2024,Varanasi,Burglary,2
+2024,Varanasi,Domestic Violence,2
+2024,Varanasi,Firearm Offense,2
+2024,Varanasi,Homicide,2
+2024,Varanasi,Sexual Assault,2
+2024,Varanasi,Vandalism,2
+2024,Vasai,Burglary,2
+2024,Vasai,Counterfeiting,2
+2024,Vasai,Firearm Offense,2
+2024,Vasai,Fraud,2
+2024,Vasai,Illegal Possession,2
+2024,Vasai,Shoplifting,2
+2024,Visakhapatnam,Vehicle - Stolen,2
+2024,Bhopal,Domestic Violence,1
+2024,Faridabad,Burglary,1
+2024,Faridabad,Cybercrime,1
+2024,Faridabad,Fraud,1
+2024,Faridabad,Public Intoxication,1
+2024,Kalyan,Domestic Violence,1
+2024,Kalyan,Fraud,1
+2024,Kalyan,Kidnapping,1
+2024,Kalyan,Robbery,1
+2024,Ludhiana,Cybercrime,1
+2024,Ludhiana,Firearm Offense,1
+2024,Ludhiana,Public Intoxication,1
+2024,Meerut,Cybercrime,1
+2024,Meerut,Extortion,1
+2024,Meerut,Homicide,1
+2024,Meerut,Illegal Possession,1
+2024,Nashik,Identity Theft,1
+2024,Nashik,Kidnapping,1
+2024,Nashik,Shoplifting,1
+2024,Nashik,Traffic Violation,1
+2024,Nashik,Vandalism,1
+2024,Patna,Homicide,1
+2024,Rajkot,Cybercrime,1
+2024,Rajkot,Domestic Violence,1
+2024,Rajkot,Extortion,1
+2024,Rajkot,Homicide,1
+2024,Rajkot,Robbery,1
+2024,Srinagar,Assault,1
+2024,Srinagar,Domestic Violence,1
+2024,Srinagar,Extortion,1
+2024,Srinagar,Homicide,1
+2024,Srinagar,Illegal Possession,1
+2024,Srinagar,Vehicle - Stolen,1
+2024,Thane,Arson,1
+2024,Varanasi,Fraud,1
+2024,Varanasi,Illegal Possession,1
+2024,Varanasi,Vehicle - Stolen,1
+2024,Vasai,Cybercrime,1
+2024,Vasai,Homicide,1
+2024,Vasai,Public Intoxication,1
+2024,Vasai,Robbery,1
+2024,Vasai,Traffic Violation,1
+2024,Vasai,Vandalism,1
+2024,Vasai,Vehicle - Stolen,1

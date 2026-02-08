@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Public Safety Chatbot</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8fafc;
+      color: #0f172a;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background: #1e3a8a;
+      color: white;
+      padding: 16px;
+      font-size: 20px;
+      font-weight: bold;
+      text-align: center;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: auto;
+      padding: 24px;
+    }
+
+    textarea, button {
+      width: 100%;
+      padding: 12px;
+      margin-top: 12px;
+      border-radius: 6px;
+      border: 1px solid #cbd5f5;
+      font-size: 16px;
+    }
+
+    button {
+      background: #2563eb;
+      color: white;
+      cursor: pointer;
+      font-weight: bold;
+      border: none;
+    }
+
+    button:hover {
+      background: #1d4ed8;
+    }
+
+    .chat-box {
+      margin-top: 24px;
+      background: #ffffff;
+      border-radius: 8px;
+      padding: 16px;
+      border: 1px solid #e5e7eb;
+      max-height: 400px;
+      overflow-y: auto;
+    }
+
+    .message {
+      margin-bottom: 12px;
+    }
+
+    .user {
+      color: #1e40af;
+      font-weight: bold;
+    }
+
+    .bot {
+      color: #065f46;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 30px;
+      font-size: 14px;
+      color: #64748b;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  🛡️ Public Safety Chatbot
+</header>
+
+<div class="container">
+  <p>
+    Ask questions about <b>public safety guidelines, precautions, and awareness</b>.
+    This chatbot does not collect personal data.
+  </p>
+
+  <textarea
+    id="question"
+    rows="3"
+    placeholder="Ask a public safety question..."
+  ></textarea>
+
+  <button onclick="askPublic()">Ask</button>
+
+  <div class="chat-box" id="chat-box"></div>
+
+  <footer>
+    Powered by AI · Public Safety Information Only
+  </footer>
+</div>
+
+<script>
+  async function askPublic() {
+    const questionEl = document.getElementById("question");
+    const question = questionEl.value.trim();
+
+    if (!question) return;
+
+    const chatBox = document.getElementById("chat-box");
+
+    chatBox.innerHTML += `
+      <div class="message user">You: ${question}</div>
+    `;
+
+    questionEl.value = "";
+
+    const res = await fetch("/chat/public", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ question })
+    });
+
+    const data = await res.json();
+
+    chatBox.innerHTML += `
+      <div class="message bot">Bot: ${data.answer}</div>
+    `;
+
+    chatBox.scrollTop = chatBox.scrollHeight;
+  }
+</script>
+
+</body>
+</html>
